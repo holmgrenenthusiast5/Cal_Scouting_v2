@@ -19,16 +19,16 @@ decile,n,successes,predicted,observed,board,outcome
 8,20,7,0.2571260997067448,0.35,Main board,All ACC Level Impact
 9,21,14,0.29987830909489893,0.6666666666666666,Main board,All ACC Level Impact
 10,21,11,0.3876234364713627,0.5238095238095238,Main board,All ACC Level Impact
-1,3,1,0.48508432507514954,0.3333333333333333,Limited possessions,Above ACC median
-2,3,1,0.5289180874824524,0.3333333333333333,Limited possessions,Above ACC median
-3,3,1,0.5726702809333801,0.3333333333333333,Limited possessions,Above ACC median
-4,3,1,0.6205798983573914,0.3333333333333333,Limited possessions,Above ACC median
-5,2,0,0.6443866491317749,0.0,Limited possessions,Above ACC median
-6,3,2,0.6608615517616272,0.6666666666666666,Limited possessions,Above ACC median
-7,3,2,0.6862636208534241,0.6666666666666666,Limited possessions,Above ACC median
-8,3,1,0.7039821743965149,0.3333333333333333,Limited possessions,Above ACC median
-9,3,2,0.7566081881523132,0.6666666666666666,Limited possessions,Above ACC median
-10,3,2,0.8068074584007263,0.6666666666666666,Limited possessions,Above ACC median
+1,3,2,0.38418459101349534,0.6666666666666666,Limited possessions,Above ACC median
+2,3,1,0.4255486885021848,0.3333333333333333,Limited possessions,Above ACC median
+3,3,1,0.45995825180732663,0.3333333333333333,Limited possessions,Above ACC median
+4,3,2,0.4887205835308686,0.6666666666666666,Limited possessions,Above ACC median
+5,2,1,0.5073018696914822,0.5,Limited possessions,Above ACC median
+6,3,0,0.5203961437520159,0.0,Limited possessions,Above ACC median
+7,3,2,0.5367877668716773,0.6666666666666666,Limited possessions,Above ACC median
+8,3,1,0.5474480753360703,0.3333333333333333,Limited possessions,Above ACC median
+9,3,2,0.5640281775469543,0.6666666666666666,Limited possessions,Above ACC median
+10,3,1,0.6197746511937239,0.3333333333333333,Limited possessions,Above ACC median
 1,3,0,0.027164435014128685,0.0,Limited possessions,All ACC Level Impact
 2,3,0,0.04149613156914711,0.0,Limited possessions,All ACC Level Impact
 3,3,0,0.04866373538970947,0.0,Limited possessions,All ACC Level Impact
