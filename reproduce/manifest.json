@@ -1,0 +1,19 @@
+{
+  "coverage/counts.csv": "3eeaba78058c82315c2bd6703eeade1f46d4e7ac196636514f53c031c10e1c7a",
+  "coverage/historical/results.csv": "23a63cf89dcdd9641b61e0ecebd6e90fb9298e01426adad21959e9f923c088e2",
+  "coverage/historical/tie_sensitivity.csv": "9765f80e6d4bcd771415d499935420778e19bf3a811bda353b7aa298175899c2",
+  "coverage/limited.csv": "bfbf25e364c41f3baaaf65f7d8a6b5b19f9bb71a56b13e56538f6f99b8cd5bc7",
+  "coverage/main.csv": "b3213f66aad96a055d535b94f5e184648bdf3812ec7a96a683f822d07bb3265b",
+  "coverage/optional_holdout.csv": "9eab9752e4411c95c8c851ab62b746dbc227ccc940f59b8fe7edb52ae4d03572",
+  "coverage/ridge_replay.csv": "b15e0e39b80e045199e0e26860a9868462be2d3e25ab721cd51b9928af1d83ce",
+  "coverage/scores.js": "3f55cbcd3fa2422e62802d4c518e8851b5c149b9cc796b82f82d22f6414c3c7e",
+  "reproduce/generated/boost.json": "6f6ead2977c49f26bf391a60636f162ff48b87d0aa756636b6e4ad7c20115456",
+  "reproduce/generated/boost_backtest.csv": "468e11fbc852388699fdfdb659dd0b296167885e0705ecb331cf32a1dbd9b239",
+  "reproduce/generated/boost_probability.json": "8526e116372dff7e25a0b9d0a094f94cfc73b2843573e46132cddabe03c3d222",
+  "reproduce/generated/boost_scouting.csv": "a72e54bb060c693168b7c77fa15a36e7db77ac09160de12a2031c0c589ffd76c",
+  "reproduce/generated/ridge.json": "a86bc5b31eca360c760e36b1ef96f62250a71732abc938ba1ae9f32207d6c065",
+  "skill_score/results/contributions.csv": "ff4bd401bef0542599b284fe2921f3ca81a407be1d9489b6d37de20ceaa61f59",
+  "skill_score/results/heldout.csv": "59a4d6bd7eba5e230c77133bbdfe1b0871e3151632b696d76cee1a1a1d9946c3",
+  "skill_score/results/legacy_scores.csv": "2cf88d8007bcbf82d69e5b4f5d6ba7a3ba7e0b58557606db1cc58e435ffea5e0",
+  "skill_score/results/weights.csv": "e214711c136c1ac45483f050070c6a87668c291a63e72c1a6b8f74a55e8f2316"
+}

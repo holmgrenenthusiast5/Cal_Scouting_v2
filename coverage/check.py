@@ -14,7 +14,7 @@ roles=pd.read_csv('skill_score/results/legacy_scores.csv')
 verified=pd.read_csv(out/'verified_ids.csv')
 skill=pd.read_csv('skill_score/results/contributions.csv').set_index('id')
 ridge=pd.read_csv(out/'ridge_replay.csv').set_index('box_id')
-main_ids=set(pd.read_csv(out/'archived_inputs_checked.csv').box_id)
+main_fit=pd.read_csv('reproduce/generated/boost_scouting.csv').set_index('box_id',verify_integrity=True)
 published={}
 summaries=[]
 for board,file,key in [('main','scouting-board.csv','Player'),('limited','limited-projections.csv','name')]:
@@ -48,9 +48,9 @@ for board,file,key in [('main','scouting-board.csv','Player'),('limited','limite
         link=links.loc[name]
         box=int(link.box_id)
         cols=[c for c in data if '(%)' in c]
-        if board=='main' and box in main_ids:
-            data.loc[i,cols]=original.loc[name,cols].values
-            data.loc[i,'Score status']='Identity checked; archived XGBoost probabilities'
+        if board=='main' and box in main_fit.index:
+            data.loc[i,cols]=(100*main_fit.loc[box,['median_p','impact_p']]).round(2).values
+            data.loc[i,'Score status']='Identity checked; reproduced XGBoost probabilities'
         elif board=='limited' and box in ridge.index:
             r=ridge.loc[box]
             data.loc[i,cols]=r[['p0','p1']].round(2).values
