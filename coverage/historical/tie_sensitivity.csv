@@ -1,0 +1,13 @@
+sample,year,label,tied,slots,minimum,maximum
+original,2024,above,3,2,9,9
+original,2024,star,3,2,7,7
+original,2025,above,6,4,8,9
+original,2025,star,6,4,4,6
+original,2026,above,1,1,8,8
+original,2026,star,1,1,5,5
+verified,2024,above,3,2,9,9
+verified,2024,star,3,2,7,7
+verified,2025,above,6,4,8,9
+verified,2025,star,6,4,4,6
+verified,2026,above,1,1,8,8
+verified,2026,star,1,1,5,5
