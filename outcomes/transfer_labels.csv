@@ -325,7 +325,7 @@ season,id,player,school,from_school,acc,transfer,minutes,available,rapm,minute_s
 2025,73163,A.J. Staton-McCray,Miami FL,Samford,True,True,676.8,1250,-1.5656854,0.54144,0,0,1
 2025,74421,Jalen Blackmon,Miami FL,Stetson,True,True,366.3,1250,4.3840502,0.29304,0,0,0
 2025,74700,Yussif Basa-Ama,Miami FL,Yale,True,True,18.5,1250,-0.12071008,0.0148,0,0,0
-2025,75142,Brandon Johnson,Miami FL,East Carolina,True,True,924.2,1250,,0.73936,,,1
+2025,75142,Brandon Johnson,Miami FL,East Carolina,True,True,924.2,1250,-1.9047215,0.73936,0,0,1
 2025,78793,Kiree Huie,Miami FL,Idaho St.,True,True,127.6,1250,-2.3605807,0.10208,0,0,0
 2025,73121,Rubin Jones,Michigan,North Texas,False,True,712.6,1490,-0.27962838,0.47825503,0,0,1
 2025,73691,Vladislav Goldin,Michigan,Florida Atlantic,False,True,1019.4,1490,5.489634,0.68416107,1,0,1

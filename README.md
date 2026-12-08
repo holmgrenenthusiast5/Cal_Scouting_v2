@@ -1,5 +1,7 @@
 # Cal basketball scouting
 
+[Recruiting outcome definitions and rotation benchmarks](outcomes/README.md)
+
 [Rebuild the models and scouting outputs from a clean clone](reproduce/README.md)
 
 [Open the scouting boards](https://holmgrenenthusiast5.github.io/Cal_Scouting_v2/)
