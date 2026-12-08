@@ -1,0 +1,56 @@
+"""Audit legacy board exports and evaluate skills with zero attempts. Run from repo root."""
+from pathlib import Path
+import json
+import pandas as pd
+import numpy as np
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import roc_auc_score
+from sklearn.model_selection import GroupKFold
+
+out=Path('coverage')
+roles=pd.read_csv('skill_score/results/legacy_scores.csv')
+for board,file,key in [('main','scouting-board.csv','Player'),('limited','limited-projections.csv','name')]:
+    data=pd.read_csv(file)
+    # The sourced RAPM rows have a school/name key only. No verified identity bridge exists.
+    roles_board=roles.query('board==@board').set_index('published_name')
+    assert set(data[key])==set(roles_board.index)
+    for col in data.columns:
+        if 'Chance' in col or '(%)' in col or 'Skill Score' in col or col.startswith('Projected'):
+            data[col]=pd.NA
+    if board=='main':
+        trips=pd.read_csv('possession-screen.csv').query("retained")[['Player','offensive_possessions','defensive_possessions']]
+        data=data.merge(trips,on='Player',how='left',validate='one_to_one')
+        assert data[['offensive_possessions','defensive_possessions']].ge(750).all().all()
+    else:
+        published=json.JSONDecoder().raw_decode(Path('index.html').read_text().split('const data=',1)[1])[0]
+        measured=pd.DataFrame([[p[0],p[5],p[6],p[9]] for p in published],columns=['name','ORAPM','DRAPM','Total RAPM'])
+        data=data.merge(measured,on='name',validate='one_to_one')
+        assert len(data)==len(roles_board)
+        assert data[['off_possessions','def_possessions']].min(axis=1).between(250,749).all()
+    data['Score status']='Insufficient data: source ID linkage unverified'
+    data.to_csv(out/(board+'.csv'),index=False)
+counts=roles.groupby(['board','position']).size().rename('unverified_and_unscored')
+counts.to_csv(out/'counts.csv')
+raw=pd.read_csv('skill_score/inputs.csv.gz')
+skills=['FT','2P','3P','AST','TOV','STL','BLK','OREB','DREB']
+s=raw.groupby('id').sum(numeric_only=True)
+x=pd.DataFrame({k:s[k]/s[k+'_den'].replace(0,np.nan) for k in skills})
+meta=raw.drop_duplicates('id').set_index('id').loc[x.index]
+rows=[]
+for train,test in GroupKFold(5).split(x,groups=meta.team):
+    cutoff=meta.iloc[train].net_rapm.quantile(.75)
+    for i in test:
+        if not x.iloc[i].isna().any(): continue
+        cols=x.columns[x.iloc[i].notna()]
+        tr=meta.iloc[train]
+        ids=x.loc[tr.index[tr.role==meta.iloc[i].role],cols].dropna().index
+        labels=meta.loc[ids,'net_rapm']>cutoff
+        if labels.nunique()<2: continue
+        model=make_pipeline(StandardScaler(),LogisticRegression()).fit(x.loc[ids,cols],labels)
+        rows.append([x.index[i],','.join(x.columns[x.iloc[i].isna()]),meta.iloc[i].role,meta.iloc[i].net_rapm>cutoff,model.predict_proba(x.iloc[[i]][cols])[0,1]])
+r=pd.DataFrame(rows,columns=['id','zero_attempt_skill','position','above_quarter','score'])
+r.to_csv(out/'optional_holdout.csv',index=False)
+for k,g in r.groupby('zero_attempt_skill'):
+    print(k,len(g),g.above_quarter.sum(),roc_auc_score(g.above_quarter,g.score) if g.above_quarter.nunique()==2 else None)
