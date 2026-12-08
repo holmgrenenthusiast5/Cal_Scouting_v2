@@ -1,7 +1,7 @@
-board,position,unverified_and_unscored
-limited,Big,84
-limited,Forward,122
-limited,Guard,212
-main,Big,60
-main,Forward,197
-main,Guard,406
+position,players,verified,forecasts,skills,board
+Big,60,58,58,42,main
+Forward,197,197,197,188,main
+Guard,406,401,401,397,main
+Big,84,84,84,26,limited
+Forward,122,122,122,69,limited
+Guard,212,207,207,129,limited

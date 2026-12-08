@@ -11,11 +11,18 @@ from sklearn.model_selection import GroupKFold
 
 out=Path('coverage')
 roles=pd.read_csv('skill_score/results/legacy_scores.csv')
+verified=pd.read_csv(out/'verified_ids.csv')
+skill=pd.read_csv('skill_score/results/contributions.csv').set_index('id')
+ridge=pd.read_csv(out/'ridge_replay.csv').set_index('box_id')
+main_ids=set(pd.read_csv(out/'archived_inputs_checked.csv').box_id)
+published={}
+summaries=[]
 for board,file,key in [('main','scouting-board.csv','Player'),('limited','limited-projections.csv','name')]:
     data=pd.read_csv(file)
     # The sourced RAPM rows have a school/name key only. No verified identity bridge exists.
     roles_board=roles.query('board==@board').set_index('published_name')
     assert set(data[key])==set(roles_board.index)
+    original=data.copy().set_index(key)
     for col in data.columns:
         if 'Chance' in col or '(%)' in col or 'Skill Score' in col or col.startswith('Projected'):
             data[col]=pd.NA
@@ -24,15 +31,43 @@ for board,file,key in [('main','scouting-board.csv','Player'),('limited','limite
         data=data.merge(trips,on='Player',how='left',validate='one_to_one')
         assert data[['offensive_possessions','defensive_possessions']].ge(750).all().all()
     else:
-        published=json.JSONDecoder().raw_decode(Path('index.html').read_text().split('const data=',1)[1])[0]
-        measured=pd.DataFrame([[p[0],p[5],p[6],p[9]] for p in published],columns=['name','ORAPM','DRAPM','Total RAPM'])
+        measurements=json.JSONDecoder().raw_decode(Path('index.html').read_text().split('const data=',1)[1])[0]
+        measured=pd.DataFrame([[p[0],p[5],p[6],p[9]] for p in measurements],columns=['name','ORAPM','DRAPM','Total RAPM'])
         data=data.merge(measured,on='name',validate='one_to_one')
         assert len(data)==len(roles_board)
         assert data[['off_possessions','def_possessions']].min(axis=1).between(250,749).all()
     data['Score status']='Insufficient data: source ID linkage unverified'
+    links=verified.query('board==@board and inputs_complete').set_index('player')
+    mapped=data[key].map(links.halo_id)
+    scores=mapped.map(skill.score)
+    ranks=scores.rank(method='average')
+    data['Skill Score percentile']=(1+98*(ranks-1)/(scores.count()-1)).round()
+    published[board]={}
+    for i,name in data[key].items():
+        if name not in links.index:continue
+        link=links.loc[name]
+        box=int(link.box_id)
+        cols=[c for c in data if '(%)' in c]
+        if board=='main' and box in main_ids:
+            data.loc[i,cols]=original.loc[name,cols].values
+            data.loc[i,'Score status']='Identity checked; archived XGBoost probabilities'
+        elif board=='limited' and box in ridge.index:
+            r=ridge.loc[box]
+            data.loc[i,cols]=r[['p0','p1']].round(2).values
+            data.loc[i,['Projected offense','Projected defense','Projected total']]=np.round([r.projO,r.projD,r.projO+r.projD],2)
+            data.loc[i,'Score status']='Identity checked; ridge probabilities recalculated'
+        else:
+            data.loc[i,'Score status']='Identity checked; forecast inputs unresolved'
+        vals=data.loc[i,cols+['Skill Score percentile']].tolist()
+        published[board][name]=[None if pd.isna(v) else float(v) for v in vals]
+    data['Skill model position']=mapped.map(skill.role)
+    data['Skill Score status']=np.where(scores.notna(),'Rebuilt position model','Insufficient data')
     data.to_csv(out/(board+'.csv'),index=False)
-counts=roles.groupby(['board','position']).size().rename('unverified_and_unscored')
-counts.to_csv(out/'counts.csv')
+    summary=pd.DataFrame({'position':data[key].map(roles_board.position),'verified':data[key].isin(links.index),'forecasts':data[cols[0]].notna(),'skills':scores.notna()})
+    group=summary.groupby('position').agg(players=('position','size'),verified=('verified','sum'),forecasts=('forecasts','sum'),skills=('skills','sum'))
+    summaries.append(group.assign(board=board))
+pd.concat(summaries).to_csv(out/'counts.csv')
+(out/'scores.js').write_text('const releasedScores='+json.dumps(published,allow_nan=False,separators=(',',':'))+';')
 raw=pd.read_csv('skill_score/inputs.csv.gz')
 skills=['FT','2P','3P','AST','TOV','STL','BLK','OREB','DREB']
 s=raw.groupby('id').sum(numeric_only=True)
