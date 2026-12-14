@@ -13,8 +13,8 @@ out=Path('coverage')
 roles=pd.read_csv('skill_score/results/legacy_scores.csv')
 verified=pd.read_csv(out/'verified_ids.csv')
 skill=pd.read_csv('skill_score/results/contributions.csv').set_index('id')
-ridge=pd.read_csv(out/'ridge_replay.csv').set_index('box_id')
-main_fit=pd.read_csv('reproduce/generated/boost_scouting.csv').set_index('box_id',verify_integrity=True)
+forecasts=pd.read_csv('outcomes/forecasts.csv').set_index(['board','id'],verify_integrity=True)
+cols=['In the Rotation (%)','Impact Player (%)','All-Conference Level (%)']
 published={}
 summaries=[]
 for board,file,key in [('main','scouting-board.csv','Player'),('limited','limited-projections.csv','name')]:
@@ -22,10 +22,8 @@ for board,file,key in [('main','scouting-board.csv','Player'),('limited','limite
     # The sourced RAPM rows have a school/name key only. No verified identity bridge exists.
     roles_board=roles.query('board==@board').set_index('published_name')
     assert set(data[key])==set(roles_board.index)
-    original=data.copy().set_index(key)
-    for col in data.columns:
-        if 'Chance' in col or '(%)' in col or 'Skill Score' in col or col.startswith('Projected'):
-            data[col]=pd.NA
+    data=data.drop(columns=[c for c in data if '(%)' in c or c.startswith('Projected')])
+    data[cols]=np.nan
     if board=='main':
         trips=pd.read_csv('possession-screen.csv').query("retained")[['Player','offensive_possessions','defensive_possessions']]
         data=data.merge(trips,on='Player',how='left',validate='one_to_one')
@@ -47,17 +45,9 @@ for board,file,key in [('main','scouting-board.csv','Player'),('limited','limite
         if name not in links.index:continue
         link=links.loc[name]
         box=int(link.box_id)
-        cols=[c for c in data if '(%)' in c]
-        if board=='main' and box in main_fit.index:
-            data.loc[i,cols]=(100*main_fit.loc[box,['median_p','impact_p']]).round(2).values
-            data.loc[i,'Score status']='Identity checked; reproduced XGBoost probabilities'
-        elif board=='limited' and box in ridge.index:
-            r=ridge.loc[box]
-            data.loc[i,cols]=r[['p0','p1']].round(2).values
-            data.loc[i,['Projected offense','Projected defense','Projected total']]=np.round([r.projO,r.projD,r.projO+r.projD],2)
-            data.loc[i,'Score status']='Identity checked; ridge probabilities recalculated'
-        else:
-            data.loc[i,'Score status']='Identity checked; forecast inputs unresolved'
+        prediction=forecasts.loc[(board,box),['rotation_p','impact_p','all_conference_level_p']]
+        data.loc[i,cols]=(prediction*100).round(2).values
+        data.loc[i,'Score status']='Identity checked'
         vals=data.loc[i,cols+['Skill Score percentile']].tolist()
         published[board][name]=[None if pd.isna(v) else float(v) for v in vals]
     data['Skill model position']=mapped.map(skill.role)
