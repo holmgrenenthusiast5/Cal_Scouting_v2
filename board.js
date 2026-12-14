@@ -15,7 +15,7 @@ function showPlayer(i){
  const metrics=[['Overall',4,5],['Offense',11,13],['Defense',12,14]];
  const cell=c=>p[c]==null?'N/A':format(p[c])+' · #'+ranks[c].get(p[c]);
  el('bio').innerHTML='<div class="eyebrow">Player profile</div><h2>'+text(p[0])+'</h2><p>'+text(p[3])+' · '+text(p[2])+'<br>2025–26 performance at '+text(p[1])+'</p><div class="stats"><div><strong>'+pct(p[17])+'</strong>In the Rotation</div><div><strong>'+pct(p[9])+'</strong>Impact Player</div></div><h3>Measured impact</h3><table><thead><tr><th>2025–26</th><th>Halo · rank</th><th>Model RAPM · rank</th></tr></thead><tbody>'+metrics.map(([k,a,b])=>'<tr><td>'+k+'</td><td>'+cell(a)+'</td><td>'+cell(b)+'</td></tr>').join('')+'<tr><td>Board percentile</td><td>'+format(p[7])+'</td><td>'+format(p[8])+'</td></tr></tbody></table>'+(p[5]==null?'<p>Cross-source player match unresolved. ACC probabilities unavailable.</p>':'');
- el('profile').showModal();
+ addProjections('main',p[0]);
 }
 function draw(){
  const revised=+el('source').value, off=revised?13:11, def=off+1,total=4+revised;
