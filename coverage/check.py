@@ -16,6 +16,7 @@ skill=pd.read_csv('skill_score/results/contributions.csv').set_index('id')
 forecasts=pd.read_csv('outcomes/forecasts.csv').set_index(['board','id'],verify_integrity=True)
 cols=['In the Rotation (%)','Impact Player (%)','All-Conference Level (%)']
 published={}
+ratings=pd.read_csv('outcomes/sources.csv.gz').query('year==2026').set_index('id',verify_integrity=True)
 summaries=[]
 for board,file,key in [('main','scouting-board.csv','Player'),('limited','limited-projections.csv','name')]:
     data=pd.read_csv(file)
@@ -36,6 +37,25 @@ for board,file,key in [('main','scouting-board.csv','Player'),('limited','limite
         assert data[['off_possessions','def_possessions']].min(axis=1).between(250,749).all()
     data['Score status']='Insufficient data: source ID linkage unverified'
     links=verified.query('board==@board and inputs_complete').set_index('player')
+    ids=data[key].map(links.box_id)
+    stats=ratings.reindex(ids).set_axis(data.index)
+    assert stats.player_id.equals(data[key].map(links.ncaa_id)) or stats.player_id.fillna(-1).eq(data[key].map(links.ncaa_id).fillna(-1)).all()
+    assert stats.orapm.notna().equals(ids.notna())
+    raw=stats.orapm+stats.drapm
+    percentile=((raw.rank(method='average')-1)*100/(raw.count()-1)).round(2)
+    if board=='main':
+        data['Revised ORAPM']=stats.orapm.round(2)
+        data['Revised DRAPM']=stats.drapm.round(2)
+        data['Revised RAPM']=raw.round(2)
+        data['Difference']=(data['Revised RAPM']-data['Initial RAPM']).round(2)
+        data['Revised percentile on board']=percentile
+    else:
+        data['ORAPM']=stats.orapm.round(2)
+        data['DRAPM']=stats.drapm.round(2)
+        data['Total RAPM']=raw.round(2)
+        data['Board percentile']=percentile
+    data['SportsDataverse offensive possessions']=stats.off_poss
+    data['SportsDataverse defensive possessions']=stats.def_poss
     mapped=data[key].map(links.halo_id)
     scores=mapped.map(skill.score)
     ranks=scores.rank(method='average')
@@ -49,9 +69,11 @@ for board,file,key in [('main','scouting-board.csv','Player'),('limited','limite
         data.loc[i,cols]=(prediction*100).round(2).values
         data.loc[i,'Score status']='Identity checked'
         vals=data.loc[i,cols+['Skill Score percentile']].tolist()
+        vals.extend([round(stats.orapm[i],2),round(stats.drapm[i],2),round(raw[i],2),percentile[i]])
         published[board][name]=[None if pd.isna(v) else float(v) for v in vals]
     data['Skill model position']=mapped.map(skill.role)
     data['Skill Score status']=np.where(scores.notna(),'Rebuilt position model','Insufficient data')
+    data.rename(columns=lambda c:c.replace('Revised','SportsDataverse').replace('Initial','Halo'),inplace=True)
     data.to_csv(out/(board+'.csv'),index=False)
     summary=pd.DataFrame({'position':data[key].map(roles_board.position),'verified':data[key].isin(links.index),'forecasts':data[cols[0]].notna(),'skills':scores.notna()})
     group=summary.groupby('position').agg(players=('position','size'),verified=('verified','sum'),forecasts=('forecasts','sum'),skills=('skills','sum'))
