@@ -14,13 +14,15 @@ roles=pd.read_csv('skill_score/results/legacy_scores.csv')
 verified=pd.read_csv(out/'verified_ids.csv')
 skill=pd.read_csv('skill_score/results/contributions.csv').set_index('id')
 forecasts=pd.read_csv('outcomes/forecasts.csv').set_index(['board','id'],verify_integrity=True)
-cols=['In the Rotation (%)','Impact Player (%)','All-Conference Level (%)']
+cols=['In the Rotation (%)','Impact Player (%)']
 published={}
-ratings=pd.read_csv('outcomes/sources.csv.gz').query('year==2026').set_index('id',verify_integrity=True)
+external=pd.read_csv('outcomes/sources.csv.gz').query('year==2026').set_index('id',verify_integrity=True)
+ratings=pd.concat(pd.read_csv(f) for f in sorted(Path('reproduce/inputs').glob('scouting-*.csv'))).set_index('id',verify_integrity=True)
+ratings=ratings.rename(columns={'O':'orapm','D':'drapm'}).join(external[['player_id','off_poss','def_poss']])
 summaries=[]
 for board,file,key in [('main','scouting-board.csv','Player'),('limited','limited-projections.csv','name')]:
     data=pd.read_csv(file)
-    # The sourced RAPM rows have a school/name key only. No verified identity bridge exists.
+    # Use the verified crosswalk to attach model inputs by persistent box ID.
     roles_board=roles.query('board==@board').set_index('published_name')
     assert set(data[key])==set(roles_board.index)
     data=data.drop(columns=[c for c in data if '(%)' in c or c.startswith('Projected')])
@@ -65,7 +67,7 @@ for board,file,key in [('main','scouting-board.csv','Player'),('limited','limite
         if name not in links.index:continue
         link=links.loc[name]
         box=int(link.box_id)
-        prediction=forecasts.loc[(board,box),['rotation_p','impact_p','all_conference_level_p']]
+        prediction=forecasts.loc[(board,box),['rotation_p','impact_p']]
         data.loc[i,cols]=(prediction*100).round(2).values
         data.loc[i,'Score status']='Identity checked'
         vals=data.loc[i,cols+['Skill Score percentile']].tolist()
@@ -73,7 +75,7 @@ for board,file,key in [('main','scouting-board.csv','Player'),('limited','limite
         published[board][name]=[None if pd.isna(v) else float(v) for v in vals]
     data['Skill model position']=mapped.map(skill.role)
     data['Skill Score status']=np.where(scores.notna(),'Rebuilt position model','Insufficient data')
-    data.rename(columns=lambda c:c.replace('Revised','SportsDataverse').replace('Initial','Halo'),inplace=True)
+    data.rename(columns=lambda c:c.replace('Revised','Model').replace('Initial','Halo'),inplace=True)
     data.to_csv(out/(board+'.csv'),index=False)
     summary=pd.DataFrame({'position':data[key].map(roles_board.position),'verified':data[key].isin(links.index),'forecasts':data[cols[0]].notna(),'skills':scores.notna()})
     group=summary.groupby('position').agg(players=('position','size'),verified=('verified','sum'),forecasts=('forecasts','sum'),skills=('skills','sum'))

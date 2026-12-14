@@ -10,10 +10,10 @@ The final check compares SHA-256 hashes of the generated artifacts with the rele
 
 | Artifact | What the command rebuilds |
 |---|---|
-| Current forecasts | Recreates [three rotation-based outcomes](../outcomes/README.md), fits one logistic and two conditional XGBoost models, and writes the probabilities and validation results under outcomes/. |
+| Current forecasts | Recreates [two rotation-based outcomes](../outcomes/README.md), fits one logistic and one conditional XGBoost model, and writes the probabilities and validation results under outcomes/. |
 | Skill Score | Refits the position-specific models from the frozen skill table, writes their coefficients, held-out predictions and player contributions, and regenerates the board percentiles. |
 | Historical evaluation | Recomputes all reported statistics and tie sensitivity using the frozen player-level forecasts and audited outcomes. |
-| Published boards | Rebuilds staff CSVs, coverage counts and the JavaScript scores used by the site. Both boards read all three probabilities from outcomes/forecasts.csv. |
+| Published boards | Rebuilds staff CSVs, coverage counts and the JavaScript scores used by the site. Both boards read both probabilities from outcomes/forecasts.csv. |
 | Historical ridge and XGBoost | Fits an independent main-board model and saves its trees, feature order, empirical errors, thresholds, scouting scores and walk-forward forecasts under generated/. |
 
 ## Scope and input provenance
@@ -32,4 +32,4 @@ The replacement fits total next-season RAPM using offensive and defensive RAPM, 
 | Above Median Brier score | 0.207 | 0.214 |
 | All ACC Level Impact Brier score | 0.159 | 0.172 |
 
-The three-outcome release supersedes this fit. The original probability exports and their evaluation are retained as historical records. The runnable replacement does not reconstruct the historical estimator.
+The two-outcome release supersedes this fit. The original probability exports and their evaluation are retained as historical records. The runnable replacement does not reconstruct the historical estimator.

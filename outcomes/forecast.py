@@ -12,7 +12,7 @@ import json
 ROOT = Path(__file__).resolve().parent
 BOX = ['prior_mpg','boxO','boxD','usage','efg','three_rate','ft_rate','shots40']
 FULL = BOX + ['O','D','volume','team_strength']
-TARGETS = ['rotation','impact','all_conference_level']
+TARGETS = ['rotation','impact']
 
 
 def forecast(train, test, config, save=False):
@@ -98,7 +98,7 @@ for name,extra in {
 }.items():
     configs[name] = (rotation+extra,external+extra)
 
-def validate(config):
+def validate(config, data=data):
     folds = []
     for season in sorted(data.season.unique())[1:]:
         train = data[data.season<season]
@@ -121,15 +121,24 @@ def validate(config):
                             brier_score_loss(y,q[target+'_base'])])
     return held,pd.DataFrame(metrics,columns=['sample','target','n','hits','forecast','observed','auc','brier','base_brier'])
 
-configs["staged"] = (configs["richer"][0],configs["height"][1],configs["box_details"][1])
+# Keep every other predictor and its column order fixed for the rating swap.
+fixed_rotation = configs['richer'][0]
+external_impact = configs['height'][1]
+original_impact = [{'orapm':'O','drapm':'D'}.get(k,k) for k in external_impact]
+configs['external_pair'] = (fixed_rotation,external_impact)
+configs['without_pair'] = (fixed_rotation,[k for k in external_impact if k not in ['orapm','drapm']])
+configs['original_pair'] = (fixed_rotation,original_impact)
 runs = {key:validate(config) for key,config in configs.items()}
+complete = data.dropna(subset=['O','D','orapm','drapm'])
+for key in ['original_pair','external_pair','without_pair']:
+    runs[key+'_complete'] = validate(configs[key],complete)
 comparison = pd.concat([stats.assign(model=name) for name,(_,stats) in runs.items()])
 comparison.to_csv(ROOT/'comparison.csv',index=False,float_format='%.8g')
 for group in ['P4','ACC','limited']:
     print(group)
     print(comparison[comparison['sample']==group].pivot(index='model',columns='target',values=['auc','brier']).round(5).to_string())
 
-held,stats = runs['staged']
+held,stats = runs['original_pair']
 preds = [t+'_p' for t in TARGETS]
 columns = ['season','id','player','school','acc','exposure']+TARGETS+preds
 held[columns].to_csv(ROOT/'backtest.csv',index=False,float_format='%.8g')
@@ -145,6 +154,36 @@ pd.DataFrame(calibration,columns=['sample','target','decile','n','forecast','obs
     ROOT/'calibration.csv',index=False,float_format='%.8g')
 scout = pd.concat(pd.read_csv(f) for f in sorted((ROOT.parent/'reproduce/inputs').glob('scouting-*.csv')))
 scout = attach(scout.merge(minutes.query('season==2027'),on='id',how='left',validate='one_to_one'))
-assert scout.id.is_unique and scout[list(set().union(*configs['staged']))].notna().all().all()
-forecast(data,scout,configs['staged'],save=True)[['board','id']+preds].to_csv(
+assert scout.id.is_unique and scout[list(set().union(*configs['original_pair']))].notna().all().all()
+forecast(data,scout,configs['original_pair'],save=True)[['board','id']+preds].to_csv(
     ROOT/'forecasts.csv',index=False,float_format='%.9g')
+
+# Separate retrospective checks. Do not feed earlier vintages into deployment.
+early = pd.read_csv(ROOT/'earlier.csv.gz')
+assert early[['season','id']].duplicated().sum()==0
+extra = []
+for year in [2023,2024]:
+    for key in ['external_pair','original_pair']:
+        if key=='original_pair' and year==2023:
+            continue  # no recovered original O,D for the 2021-22 training class
+        train = early[early.season<year]
+        if key=='original_pair':
+            train=train[train.season==2023]
+        test = early[early.season==year].dropna(subset=fixed_rotation)
+        keep = ['season','id','acc']+TARGETS+preds
+        extra.append(forecast(train,test,configs[key])[keep].assign(model=key,first_train=train.season.min()))
+        if key=='external_pair' and year==2024:
+            extra.append(forecast(train[train.season==2023],test,configs[key])[keep].assign(model=key,first_train=2023))
+for key in ['external_pair','original_pair']:
+    extra.append(runs[key][0][keep].assign(model=key,first_train=2024))
+history = pd.concat(extra,ignore_index=True)
+history.to_csv(ROOT/'historical_check.csv',index=False,float_format='%.8g')
+summary = []
+for (year,key,first),sample in history.groupby(['season','model','first_train']):
+    for target in TARGETS:
+        q = sample.dropna(subset=[target])
+        y,p = q[target],q[target+'_p']
+        summary.append([year,key,first,target,len(y),y.sum(),p.mean(),y.mean(),
+                        roc_auc_score(y,p),brier_score_loss(y,p)])
+pd.DataFrame(summary,columns=['season','model','first_train','target','n','hits','forecast','observed','auc','brier']).to_csv(
+    ROOT/'historical_metrics.csv',index=False,float_format='%.8g')
