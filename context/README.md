@@ -37,7 +37,7 @@ The full projections beat raw carry-forward on all ten rates. The contribution f
 
 ## What happened to the recruiting model?
 
-We added the ten prior-information-only projections to the conditional Impact Player XGBoost model, keeping the rotation model and two recent evaluation classes fixed. ACC AUC rose from .7595 to .7636, but Brier score increased from .18096 to .18180. Across 637 Power Four transfers AUC fell from .7251 to .7203 and Brier score increased from .20394 to .20515. Lower Brier scores are better. Keep the projections as a separate scouting aid. These are exploratory comparisons on previously examined seasons.
+We added the ten prior-information-only projections to the conditional Impact Player XGBoost model, keeping the rotation model and two recent evaluation classes fixed. ACC AUC rose from .7704 to .7735, but Brier score increased from .17765 to .17874. Across 637 Power Four transfers AUC fell from .7265 to .7201 and Brier score increased from .20335 to .20503. Lower Brier scores are better. Keep the projections as a separate scouting aid. These are exploratory comparisons on previously examined seasons.
 
 ## Reproduction
 

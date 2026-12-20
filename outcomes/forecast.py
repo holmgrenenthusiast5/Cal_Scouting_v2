@@ -15,11 +15,17 @@ FULL = BOX + ['O','D','volume','team_strength']
 TARGETS = ['rotation','impact']
 
 
-def forecast(train, test, config, save=False):
+def forecast(train, test, config, save=False, rotation_history=None, impact_history=None):
     estimates = test.copy()
     probability = np.ones(len(test))
     for i, target in enumerate(TARGETS):
         eligible = train.dropna(subset=[target])
+        if i == 0 and rotation_history is not None:
+            assert rotation_history.season.max() < train.season.min() < test.season.min()
+            eligible = pd.concat([rotation_history, eligible], ignore_index=True)
+        if i and impact_history is not None:
+            assert impact_history.season.max() < train.season.min()
+            eligible = pd.concat([impact_history.dropna(subset=[target]), eligible], ignore_index=True)
         if i:
             eligible = eligible[eligible[TARGETS[i-1]] == 1]
         # A missing post-transfer RAPM excluded players from the old archive.
@@ -98,14 +104,27 @@ for name,extra in {
 }.items():
     configs[name] = (rotation+extra,external+extra)
 
-def validate(config, data=data):
+early = pd.read_csv(ROOT/'earlier.csv.gz')
+assert not early.duplicated(['season','id']).any()
+# The overlapping 2023–24 snapshot stays out of both production stages.
+extra_rotation = early.loc[early.season < data.season.min(),
+                           ['season','id','rotation'] + configs['richer'][0]].copy()
+assert extra_rotation.groupby('season').size().to_dict() == {2022:165,2023:139}
+assert extra_rotation.notna().all().all() and extra_rotation.rotation.isin([0,1]).all()
+
+def validate(config, data=data, rotation_history=extra_rotation, impact_history=None):
     folds = []
     for season in sorted(data.season.unique())[1:]:
         train = data[data.season<season]
         test = data[data.season==season]
-        result = forecast(train,test,config)
+        result = forecast(train,test,config,rotation_history=rotation_history,impact_history=impact_history)
         for target in TARGETS:
-            result[target+'_base'] = train[target].mean()
+            labels_train = train[target]
+            if target == 'rotation' and rotation_history is not None:
+                labels_train = pd.concat([rotation_history.rotation,labels_train])
+            if target == 'impact' and impact_history is not None:
+                labels_train = pd.concat([impact_history.impact,labels_train])
+            result[target+'_base'] = labels_train.mean()
         folds.append(result)
     held = pd.concat(folds)
     minimum = held[['off_poss','def_poss']].min(axis=1)
@@ -128,10 +147,17 @@ original_impact = [{'orapm':'O','drapm':'D'}.get(k,k) for k in external_impact]
 configs['external_pair'] = (fixed_rotation,external_impact)
 configs['without_pair'] = (fixed_rotation,[k for k in external_impact if k not in ['orapm','drapm']])
 configs['original_pair'] = (fixed_rotation,original_impact)
-runs = {key:validate(config) for key,config in configs.items()}
+# Keep historical candidate studies on their original windows.
+legacy = {key:validate(config,rotation_history=None) for key,config in configs.items()}
+runs = {key:validate(configs[key]) for key in ['original_pair','external_pair','without_pair']}
+# Sensitivity check only. The first archived class lacks all original RAPM inputs.
+runs['long_impact'] = validate(configs['original_pair'],impact_history=early.query('season == 2023'))
+runs.update({'short_'+k:v for k,v in legacy.items()})
+runs['external_pair'][0][['season','id','rotation','impact','rotation_p','impact_p']].to_csv(
+    ROOT/'external_backtest.csv',index=False,float_format='%.8g')
 complete = data.dropna(subset=['O','D','orapm','drapm'])
 for key in ['original_pair','external_pair','without_pair']:
-    runs[key+'_complete'] = validate(configs[key],complete)
+    runs[key+'_complete'] = validate(configs[key],complete,rotation_history=None)
 comparison = pd.concat([stats.assign(model=name) for name,(_,stats) in runs.items()])
 comparison.to_csv(ROOT/'comparison.csv',index=False,float_format='%.8g')
 for group in ['P4','ACC','limited']:
@@ -155,12 +181,10 @@ pd.DataFrame(calibration,columns=['sample','target','decile','n','forecast','obs
 scout = pd.concat(pd.read_csv(f) for f in sorted((ROOT.parent/'reproduce/inputs').glob('scouting-*.csv')))
 scout = attach(scout.merge(minutes.query('season==2027'),on='id',how='left',validate='one_to_one'))
 assert scout.id.is_unique and scout[list(set().union(*configs['original_pair']))].notna().all().all()
-forecast(data,scout,configs['original_pair'],save=True)[['board','id']+preds].to_csv(
+forecast(data,scout,configs['original_pair'],save=True,rotation_history=extra_rotation)[['board','id']+preds].to_csv(
     ROOT/'forecasts.csv',index=False,float_format='%.9g')
 
-# Separate retrospective checks. Do not feed earlier vintages into deployment.
-early = pd.read_csv(ROOT/'earlier.csv.gz')
-assert early[['season','id']].duplicated().sum()==0
+# Supplemental legacy checks retain the originally reported training windows.
 extra = []
 for year in [2023,2024]:
     for key in ['external_pair','original_pair']:
@@ -175,7 +199,7 @@ for year in [2023,2024]:
         if key=='external_pair' and year==2024:
             extra.append(forecast(train[train.season==2023],test,configs[key])[keep].assign(model=key,first_train=2023))
 for key in ['external_pair','original_pair']:
-    extra.append(runs[key][0][keep].assign(model=key,first_train=2024))
+    extra.append(legacy[key][0][keep].assign(model=key,first_train=2024))
 history = pd.concat(extra,ignore_index=True)
 history.to_csv(ROOT/'historical_check.csv',index=False,float_format='%.8g')
 summary = []

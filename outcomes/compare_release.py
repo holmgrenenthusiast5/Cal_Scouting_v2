@@ -1,13 +1,10 @@
-"""Compare frozen v2 predictions with v3 on the same new outcomes."""
-import io
+"""Compare external and original RAPM with identical expanded rotation fits."""
 from pathlib import Path
-import subprocess
 import pandas as pd
 from sklearn.metrics import roc_auc_score, brier_score_loss
 
 root = Path(__file__).resolve().parent
-old = subprocess.check_output(['git','show','693700c9a26e648d4bc9924e34690f13bb3f8680:outcomes/backtest.csv'],cwd=root)
-prior = pd.read_csv(io.BytesIO(old))
+prior = pd.read_csv(root/'external_backtest.csv')
 current = pd.read_csv(root/'backtest.csv')
 pairs = current.merge(prior,on=['season','id'],validate='one_to_one',suffixes=('','_old'))
 assert len(pairs)==len(current)==len(prior)

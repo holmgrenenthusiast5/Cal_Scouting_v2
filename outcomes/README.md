@@ -1,4 +1,4 @@
-# Recruiting outcomes v3
+# Recruiting outcomes v4
 
 These are labels for the first destination season. Both scouting boards forecast the same outcomes. A recruit's prior possession count affects the predictors, never whether his destination outcome counts.
 
@@ -21,7 +21,7 @@ Roster coverage is incomplete, including identifiers that changed across roster 
 
 The [league-wide SportsDataverse release](https://github.com/sportsdataverse/ncaa-mbb-hoops-data/blob/main/docs/models/rapm.md) supplies the outcome benchmark. Both boards display the original pre-transfer O and D estimates used in the forecast. In 2025–26, 133 rated ACC rotation players set a median of +2.41 total RAPM. The main board can still show historical Halo ratings. Its source switch does not change probabilities. Both boards retain the original possession screen and player pool. Source counts differ for some players, so the CSVs include both. Twelve unresolved identities have no forecast or external rating.
 
-1. **Rotation** uses logistic regression. Prior minutes divided by all covered team games is one predictor. The label is whether the player later earned 35% of available minutes. We never forecast exact minutes. Other inputs include adjusted offensive and defensive box impact, usage, shots per 40 minutes, height in inches, share of games played, minutes per appearance in the final ten appearances minus the season average, log cumulative minutes since 2021–22 and a Division I skill estimate. One of 839 training records lacked height and was excluded from this stage. Both confirmed zero-minute failures remain.
+1. **Rotation** uses logistic regression. Prior minutes divided by all covered team games is one predictor. The label is whether the player later earned 35% of available minutes. We never forecast exact minutes. Other inputs include adjusted offensive and defensive box impact, usage, shots per 40 minutes, height in inches, share of games played, minutes per appearance in the final ten appearances minus the season average, log cumulative minutes in the available game logs and a Division I skill estimate. One of 1,143 training records lacked height, leaving 1,142 for this stage. Both confirmed zero-minute failures remain.
 2. **Impact** uses XGBoost among rotation players to estimate how often a player beats the ACC rotation median. Inputs include prior height, minutes per team game, adjusted box impact, usage, shooting efficiency, three-point and free-throw attempt rates, shots per 40, our original ORAPM and DRAPM, log possession volume and prior team context (minutes-weighted adjusted box impact). Multiply by rotation probability to get the displayed chance.
 
 Only real transfers into Power Four programs enter these two fits. Missing prior RAPM values in historical data follow learned XGBoost branches. A missing outcome is never treated as a failure by default. Two rotation transfers lacked verified destination ratings across all training years, including one in the evaluation years. Academic class was tested separately. We lacked reliable birthdates and did not substitute class for age.
@@ -30,7 +30,7 @@ Only real transfers into Power Four programs enter these two fits. Missing prior
 
 Each prior season's adjusted rates are used to estimate next-season total SportsDataverse RAPM across returning players and transfers with at least 100 prior minutes and a linked subsequent rating. This auxiliary fit describes players who recorded subsequent ratings. It does not estimate the probability of playing. It is distinct from the staff-facing Skill Score percentile, which remains unchanged.
 
-The first forecast uses 2,414 pairs ending in 2022–23. The pool expands through the season immediately before each forecast. The final fit has 9,543 player-season pairs, including repeat players. The inputs are listed in [skill_fit.csv](skill_fit.csv). The game-level adjustment estimates team and opponent effects with weighted ridge regression, holding out entire games across five folds. Subtract the opponent effect relative to the weighted average before aggregating by minutes. The auxiliary regression uses standardized ridge with penalty 100. The stored sums of cross-products of the intercept, predictors and outcome in skill_moments.json reproduce the fit without storing every game. The reported coefficients are on the original input scales.
+For the core 2023–24 onward data, the first forecast uses 2,414 pairs ending in 2022–23. The pool expands through the season immediately before each forecast. The final fit has 9,543 player-season pairs, including repeat players. The inputs are listed in [skill_fit.csv](skill_fit.csv). The game-level adjustment estimates team and opponent effects with weighted ridge regression, holding out entire games across five folds. Subtract the opponent effect relative to the weighted average before aggregating by minutes. The auxiliary regression uses standardized ridge with penalty 100. The stored sums of cross-products of the intercept, predictors and outcome in skill_moments.json reproduce the fit without storing every game. The reported coefficients are on the original input scales.
 
 ## Why retain our original RAPM?
 
@@ -38,25 +38,38 @@ We tested which prior-season ratings help predict the same independent outcome. 
 
 | Direct predictors | Power Four impact AUC | Power Four Brier | ACC impact AUC | ACC Brier |
 |---|---:|---:|---:|---:|
-| Original O and D | 0.7251 | 0.20394 | 0.7595 | 0.18096 |
-| SportsDataverse O and D | 0.7194 | 0.20559 | 0.7560 | 0.18277 |
-| Neither pair | 0.7197 | 0.20531 | 0.7511 | 0.18298 |
+| Original O and D | 0.7265 | 0.20335 | 0.7704 | 0.17765 |
+| SportsDataverse O and D | 0.7212 | 0.20505 | 0.7653 | 0.17969 |
+| Neither pair | 0.7207 | 0.20480 | 0.7605 | 0.18005 |
 
-Higher AUC means better separation of successful and unsuccessful transfers. Lower Brier scores mean smaller squared probability errors. Our original inputs performed slightly better on both measures in both groups. Among 598 evaluated transfers with both prior rating pairs and known impact outcomes, refitting on complete cases also favored the original ratings, 0.708 versus 0.701 AUC.
+Higher AUC means better separation of successful and unsuccessful transfers. Lower Brier scores mean smaller squared probability errors. Our original inputs performed slightly better on both measures in both groups. In the original shorter training window, among 598 evaluated transfers with both prior rating pairs and known impact outcomes, refitting on complete cases also favored the original ratings, 0.708 versus 0.701 AUC.
 
-The evidence supports retaining an existing predictor while concentrating development on player features. It does not establish that our estimator is generally superior. The paired AUC change was +0.0057 with a [95% interval](rapm_interval.csv) from −0.0075 to +0.0181. We resampled 68 destination schools with replacement 2,000 times, keeping both forecasts together. The interval describes uncertainty in the evaluated sample, excluding model retraining or feature selection uncertainty. These seasons informed model selection.
+The evidence supports retaining an existing predictor while concentrating development on player features. It does not establish that our estimator is generally superior. The paired AUC change was +0.0053 with a [95% interval](rapm_interval.csv) from −0.0070 to +0.0165. We resampled 68 destination schools with replacement 2,000 times, keeping both forecasts together. The interval describes uncertainty in the evaluated sample, excluding model retraining or feature selection uncertainty. These seasons informed model selection.
 
 ## Checks and limitations
 
-The live model trains on 2023–24 arrivals for the 2024–25 test, then both earlier classes for 2025–26. [Forecasts](backtest.csv), [metrics](validation.csv) and [calibration](calibration.csv) cover 638 transfers, including 637 known impact outcomes. Calibration groups use forecast percentiles within each sample. [Release comparison](release_comparison.csv) checks predictions against commit 693700c on the same outcomes. The direct tests in [comparison.csv](comparison.csv) are original_pair, external_pair and without_pair. The complete suffix restricts training and evaluation to players with both pairs.
+The first evaluation class entered in 2024–25. Rotation trained on arrivals from 2021–22 through 2023–24. Conditional impact trained on 2023–24. Both added 2024–25 arrivals before testing 2025–26, then added 2025–26 for publication. Season IDs denote ending years. [Forecasts](backtest.csv), [metrics](validation.csv) and [calibration](calibration.csv) cover 638 transfers, including 637 known impact outcomes. Calibration groups use forecast percentiles within each sample. [RAPM comparison](release_comparison.csv) uses external_backtest.csv for the old columns and backtest.csv for the new columns, with identical rotation probabilities. The direct tests in [comparison.csv](comparison.csv) are original_pair, external_pair and without_pair. The complete suffix restricts the shorter-window analysis to both rating pairs.
 
-The 78 limited-minute transfers are defined using SportsDataverse possession counts. Their mean impact forecast was 30.4% and 20.5% qualified. Published board membership still uses the original screen. Source coverage differs and 12 board players lack verified data. Incomplete zero-minute coverage may inflate forecasts.
+### Training window comparison
+
+We held players, outcomes and evaluation seasons fixed. Each cell gives Rotation / Impact Player AUC. These seasons informed our choice, so the changes need confirmation on a fresh class.
+
+| Transfer group | Both from 2023–24 (short_original_pair) | Rotation from 2021–22 (original_pair, published) | Also extend conditional impact to 2022–23 (long_impact) |
+|---|---:|---:|---:|
+| Power Four | .729 / .725 | .738 / .726 | .738 / .725 |
+| ACC | .743 / .759 | .762 / .770 | .762 / .766 |
+| Main by possession count | .677 / .686 | .686 / .690 | .686 / .690 |
+| Limited by possession count | .707 / .777 | .720 / .755 | .720 / .729 |
+
+Extending Rotation improved overall and ACC ranking and Brier scores for both outcomes. The Impact Player probability changes because it includes the chance of entering the rotation. The conditional model stayed fixed. Extending conditional impact as well increased Power Four and ACC impact Brier scores relative to the selected model. On the limited sample, impact Brier worsened from .1473 to .1492 with the published update.
+
+The 78 limited-minute transfers are defined using SportsDataverse possession counts. Their mean impact forecast was 30.2% and 20.5% qualified. Published board membership still uses the original screen. Source coverage differs and 12 board players lack verified data. Incomplete zero-minute coverage may inflate forecasts.
 
 ### Earlier seasons
 
-[Historical tests](historical_metrics.csv) and [player-level forecasts](historical_check.csv) report the training start year separately. The external model can be evaluated in four seasons. The original pair cannot be tested for 2022–23 because the archive lacks both inputs in the 2021–22 training class. With only 2022–23 used for training, 2023–24 impact AUC was 0.672 for our inputs and 0.675 for external ratings. This is a supplemental comparison. The main two-season test retains its original training windows.
+[Historical tests](historical_metrics.csv) and [player-level forecasts](historical_check.csv) report the training start year separately. The external model can be evaluated in four seasons. The original pair cannot be tested for 2022–23 because the archive lacks both inputs in the 2021–22 training class. With only 2022–23 used for training, 2023–24 impact AUC was 0.672 for our inputs and 0.675 for external ratings. This is a supplemental comparison. These legacy checks preserve their original training windows.
 
-The frozen earlier.csv.gz contains pre-transfer features and observed labels for 2021–22 through 2023–24. For this retrospective check, we extended the same game-log and league-rating preparation back to 2019–20 and 2020–21 respectively. The earlier Big 12 excludes BYU, Cincinnati, Houston and UCF. Only observed moves with stable box IDs are recovered for the two earliest classes. One missing prior height excludes a 2023–24 case. The earlier feature snapshot is used only for supplemental tests.
+The frozen earlier.csv.gz contains pre-transfer features and observed labels for 2021–22 through 2023–24. For this retrospective check, we extended the same game-log and league-rating preparation back to 2019–20 and 2020–21 respectively. The earlier Big 12 excludes BYU, Cincinnati, Houston and UCF. Only observed moves with stable box IDs are recovered for the two earliest classes. One missing prior height excludes a 2023–24 case. The published rotation fit uses 165 arrivals from 2021–22 and 139 from 2022–23. The overlapping 2023–24 rows are excluded from the extension. All 165 lack the original pre-transfer O and D pair. The anonymous limited-history table cannot supply a verified ID join. Earlier skills and career minutes use frozen features with a longer source history. Rebuilding the older upstream features requires the original extracts. Coverage of nonparticipants is weaker in these two classes.
 
 ## Rebuilding
 

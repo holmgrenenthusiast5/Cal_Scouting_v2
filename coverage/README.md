@@ -1,4 +1,4 @@
-For the current forecasts see [three-outcome model](../outcomes/README.md). The earlier scoring procedures below describe prior releases.
+For the current forecasts see [two-outcome model](../outcomes/README.md). The earlier scoring procedures below describe prior releases.
 
 # Player identity and data coverage
 

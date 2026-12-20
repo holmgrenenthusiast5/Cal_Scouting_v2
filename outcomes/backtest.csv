@@ -1,639 +1,639 @@
 season,id,player,school,acc,exposure,rotation,impact,rotation_p,impact_p
-2025,73223,Clifford Omoruyi,Alabama,False,main,1,1,0.86844811,0.48252125
-2025,73574,Chris Youngblood,Alabama,False,main,1,1,0.88588539,0.5520927
-2025,74965,Houston Mallette,Alabama,False,limited,0,0,0.76000182,0.26820192
-2025,78677,Aden Holloway,Alabama,False,main,1,1,0.82791373,0.40654233
-2025,72644,Liam Lloyd,Arizona,False,main,0,0,0.41079863,0.15405011
-2025,73429,Trey Townsend,Arizona,False,main,1,1,0.80059092,0.57464227
-2025,76494,Jackson Francois,Arizona,False,unclassified,0,0,0.0015552576,0.00052072212
-2025,77448,Tobe Awaka,Arizona,False,main,1,0,0.84683179,0.47550585
-2025,77545,Anthony Dell'Orso,Arizona,False,main,1,1,0.76511634,0.40602637
-2025,74646,Basheer Jihad,Arizona St.,False,main,1,1,0.71359781,0.43199699
-2025,74732,Alston Mason,Arizona St.,False,main,1,0,0.8468622,0.40271454
-2025,77056,Austin Nunez,Arizona St.,False,limited,0,0,0.53692755,0.21118556
-2025,77295,BJ Freeman,Arizona St.,False,main,1,1,0.83113306,0.38112484
-2025,73459,Johnell Davis,Arkansas,False,main,1,1,0.92288538,0.63939852
-2025,73782,Kareem Watkins,Arkansas,False,unclassified,0,0,0.014298921,0.0055128838
-2025,75641,Jonas Aidoo,Arkansas,False,main,1,0,0.89042747,0.58861646
-2025,77394,Adou Thiero,Arkansas,False,main,1,1,0.6733857,0.41846303
-2025,78304,Zvonimir Ivisic,Arkansas,False,limited,1,1,0.46284919,0.22087983
-2025,79249,D.J. Wagner,Arkansas,False,main,1,1,0.63926541,0.23583684
-2025,75214,Ja'Heim Hudson,Auburn,False,limited,0,0,0.82817836,0.42716551
-2025,75218,Miles Kelly,Auburn,False,main,1,1,0.78782259,0.51700919
-2025,75364,JP Pegues,Auburn,False,main,0,0,0.8974392,0.41153022
-2025,72860,Mawot Mag,BYU,False,main,1,1,0.66965893,0.27826792
-2025,77257,Keba Keita,BYU,False,main,1,1,0.92221975,0.6032202
-2025,73237,Jeremy Roach,Baylor,False,main,1,1,0.91890032,0.62349013
-2025,73268,Norchad Omier,Baylor,False,main,1,1,0.90107006,0.62846183
-2025,73474,Jalen Celestine,Baylor,False,main,1,1,0.59791399,0.31862657
-2025,74184,Chad Venning,Boston College,True,main,1,0,0.68929012,0.37908603
-2025,74864,Joshua Beadle,Boston College,True,unclassified,1,0,0.60874315,0.26593929
-2025,75311,Roger McFarlane,Boston College,True,main,1,0,0.62228063,0.23335618
-2025,77414,Dion Brown,Boston College,True,main,1,0,0.81737528,0.51628192
-2025,71489,Jovan Blacksher Jr.,California,True,limited,1,1,0.69573217,0.34491259
-2025,73086,Mady Sissoko,California,True,main,1,0,0.6839673,0.32011298
-2025,74744,Christian Tucker,California,True,main,0,0,0.69002726,0.27489406
-2025,76072,Joshua Ola-Joseph,California,True,main,0,0,0.71149919,0.28800577
-2025,76121,DJ Campbell,California,True,unclassified,1,,0.69715228,0.32212864
-2025,76478,BJ Omot,California,True,main,0,0,0.56449442,0.21168627
-2025,76513,Lee Dort,California,True,unclassified,0,0,0.0029756532,0.0011604993
-2025,77622,Rytis Petraitis,California,True,main,1,1,0.78452848,0.42510099
-2025,79156,Andrej Stojakovic,California,True,main,1,1,0.49061864,0.16942775
-2025,75621,Connor Hickman,Cincinnati,False,main,0,0,0.87743618,0.55162552
-2025,76429,Dillon Mitchell,Cincinnati,False,main,1,1,0.85070829,0.58803397
-2025,79189,Arrinten Page,Cincinnati,False,limited,0,0,0.39315226,0.16397678
-2025,72292,Viktor Lakhin,Clemson,True,main,1,1,0.89752021,0.5290833
-2025,72790,Myles Foster,Clemson,True,main,0,0,0.8020121,0.46319157
-2025,75108,Jaeden Zackery,Clemson,True,main,1,1,0.85695547,0.51071064
-2025,77251,Christian Reeves,Clemson,True,unclassified,0,0,0.055567011,0.02291551
-2025,73393,Andrej Jakimovski,Colorado,False,main,1,1,0.72847061,0.51646616
-2025,72052,Mason Gillis,Duke,True,main,0,0,0.90924053,0.53414768
-2025,74127,Sion James,Duke,True,main,1,1,0.78062123,0.49076002
-2025,77128,Maliq Brown,Duke,True,main,0,0,0.83345494,0.53534605
-2025,73134,Alijah Martin,Florida,False,main,1,1,0.88482585,0.5853126
-2025,77216,Sam Alexis,Florida,False,main,0,0,0.7158543,0.33121259
-2025,78281,Rueben Chinyelu,Florida,False,main,1,0,0.698293,0.40876673
-2025,75571,Bostyn Holt,Florida St.,True,main,0,0,0.41494014,0.16530445
-2025,78131,Jerry Deng,Florida St.,True,main,1,0,0.38834375,0.16181658
-2025,73239,Tyrin Lawrence,Georgia,False,main,1,1,0.79384323,0.42267437
-2025,73830,Dakota Leffew,Georgia,False,limited,1,1,0.79704266,0.35623443
-2025,77157,RJ Godfrey,Georgia,False,main,1,1,0.81405513,0.46276422
-2025,77232,Justin Abson,Georgia,False,main,0,0,0.79411959,0.43491335
-2025,78048,De'Shayne Montgomery,Georgia,False,limited,0,0,0.69861655,0.32135094
-2025,72491,Luke O'Brien,Georgia Tech,True,main,0,0,0.76009012,0.44806901
-2025,74331,Ryan Mutombo,Georgia Tech,True,under_250,0,0,0.17282719,0.063214123
-2025,74399,Javian McCollum,Georgia Tech,True,main,1,0,0.87398085,0.5823873
-2025,75129,Duncan Powell,Georgia Tech,True,main,1,0,0.64965097,0.2073935
-2025,76810,Milos Uzan,Houston,False,main,1,1,0.81777882,0.45676164
-2025,76818,Kylan Boswell,Illinois,False,main,1,1,0.9132452,0.62157852
-2025,77181,Tre White,Illinois,False,main,1,1,0.68226909,0.40275903
-2025,78089,Jake Davis,Illinois,False,main,0,0,0.54415135,0.27174269
-2025,78216,Carey Booth,Illinois,False,main,0,0,0.62558755,0.29930873
-2025,78423,Ben Humrichous,Illinois,False,main,1,1,0.69153504,0.37731949
-2025,70681,Oumar Ballo,Indiana,False,main,1,1,0.90809419,0.62770076
-2025,74383,Luke Goode,Indiana,False,main,1,1,0.8025436,0.47121302
-2025,75512,Myles Rice,Indiana,False,main,1,1,0.86343717,0.62381613
-2025,75550,Langdon Hatton,Indiana,False,main,0,0,0.45808158,0.15819157
-2025,77679,Kanaan Carlyle,Indiana,False,main,0,0,0.59952223,0.27983863
-2025,73024,Drew Thelwell,Iowa,False,main,1,0,0.70263228,0.31497791
-2025,78212,Seydou Traore,Iowa,False,main,0,0,0.58295213,0.27891006
-2025,70611,Brandton Chatfield,Iowa St.,False,main,1,0,0.77269387,0.39631616
-2025,72805,Nate Heise,Iowa St.,False,main,1,1,0.82508464,0.57017675
-2025,73354,Dishon Jackson,Iowa St.,False,main,1,0,0.77890705,0.41472174
-2025,77391,Joshua Jefferson,Iowa St.,False,main,1,1,0.89373453,0.61291751
-2025,73400,Shakeel Moore,Kansas,False,main,0,0,0.8587296,0.47607485
-2025,74884,Zeke Mayo,Kansas,False,main,1,1,0.83841635,0.50718379
-2025,76119,David Coit,Kansas,False,main,1,1,0.80664959,0.35786507
-2025,76604,AJ Storr,Kansas,False,main,1,0,0.84488604,0.46565065
-2025,77083,Rylan Griffen,Kansas,False,main,1,0,0.83182269,0.5287157
-2025,72419,Coleman Hawkins,Kansas St.,False,main,1,1,0.92497643,0.63937025
-2025,76084,Achor Achor,Kansas St.,False,main,0,0,0.91151091,0.52856972
-2025,76484,Brendan Hausen,Kansas St.,False,main,1,1,0.78244855,0.45941423
-2025,76485,Dug McDaniel,Kansas St.,False,main,1,1,0.86284493,0.47554852
-2025,77028,Ugonna Onyenso,Kansas St.,False,main,0,0,0.55595456,0.29805852
-2025,77187,CJ Jones,Kansas St.,False,main,1,0,0.62367592,0.29712517
-2025,77272,Max Jones,Kansas St.,False,main,1,0,0.78183838,0.52836635
-2025,78193,Baye Fall,Kansas St.,False,under_250,0,0,0.053587726,0.026627653
-2025,72542,Andrew Carr,Kentucky,False,main,1,1,0.85482313,0.5545016
-2025,72650,Jaxson Robinson,Kentucky,False,main,1,1,0.84716912,0.59651769
-2025,73256,Koby Brea,Kentucky,False,main,1,1,0.83485936,0.56646686
-2025,73274,Lamont Butler,Kentucky,False,limited,1,1,0.89507229,0.52577604
-2025,73458,Amari Williams,Kentucky,False,main,1,1,0.92199814,0.61640583
-2025,73770,Kerr Kriisa,Kentucky,False,main,0,0,0.69231365,0.26674499
-2025,75782,Ansley Almonor,Kentucky,False,unclassified,1,0,0.6278007,0.22154862
-2025,76600,Otega Oweh,Kentucky,False,main,1,1,0.86649609,0.51858863
-2025,78605,Brandon Garrison,Kentucky,False,main,1,0,0.75506632,0.41352515
-2025,73017,Jordan Sears,LSU,False,main,1,1,0.86076393,0.4744016
-2025,73216,Dji Bailey,LSU,False,main,1,1,0.79575032,0.49117529
-2025,74748,Cam Carter,LSU,False,main,1,1,0.88244905,0.44393312
-2025,71212,Noah Waterman,Louisville,True,main,1,0,0.804367,0.41642757
-2025,72274,Frank Anselem-Ibe,Louisville,True,limited,0,0,0.70899476,0.35926217
-2025,72485,Terrence Edwards Jr.,Louisville,True,main,1,1,0.86608472,0.47733409
-2025,73085,Kasean Pryor,Louisville,True,main,0,0,0.84697266,0.53438577
-2025,73103,J'Vonne Hadley,Louisville,True,main,1,1,0.84102749,0.57089135
-2025,74781,Aboubacar Traore,Louisville,True,main,0,0,0.89876994,0.52799909
-2025,74819,Reyne Smith,Louisville,True,main,1,1,0.87819335,0.51216789
-2025,75376,Chucky Hepburn,Louisville,True,main,1,1,0.92399814,0.66617976
-2025,76028,Spencer Legg,Louisville,True,under_250,0,0,0.086858893,0.030652193
-2025,76080,Koren Johnson,Louisville,True,main,0,0,0.89591268,0.47958784
-2025,77146,Cole Sherman,Louisville,True,unclassified,0,0,0.37064364,0.15226741
-2025,78447,James Scott,Louisville,True,main,1,1,0.69056357,0.38379656
-2025,73550,Selton Miguel,Maryland,False,main,1,0,0.84022329,0.60308931
-2025,76218,Ja'Kobi Gillespie,Maryland,False,main,1,1,0.91949691,0.45929488
-2025,76674,Tafara Gapare,Maryland,False,main,0,0,0.59138819,0.26329413
-2025,76934,Jayhlon Young,Maryland,False,limited,0,0,0.6618555,0.23952655
-2025,72605,Lynn Kidd,Miami FL,True,main,1,0,0.90223418,0.38763952
-2025,73163,A.J. Staton-McCray,Miami FL,True,main,1,0,0.79382925,0.43550217
-2025,74421,Jalen Blackmon,Miami FL,True,main,0,0,0.71070138,0.39169609
-2025,74700,Yussif Basa-Ama,Miami FL,True,under_250,0,0,0.36530366,0.18841971
-2025,75142,Brandon Johnson,Miami FL,True,main,1,0,0.78128831,0.51682248
-2025,78793,Kiree Huie,Miami FL,True,main,0,0,0.43429949,0.16025744
-2025,73121,Rubin Jones,Michigan,False,main,1,0,0.86377197,0.52748347
-2025,73691,Vladislav Goldin,Michigan,False,main,1,1,0.88145535,0.61069474
-2025,76149,Tre Donaldson,Michigan,False,main,1,1,0.90054267,0.49925578
-2025,76252,Roddy Gayle Jr.,Michigan,False,main,1,1,0.85945084,0.57270506
-2025,76635,Danny Wolf,Michigan,False,main,1,1,0.78445904,0.49594384
-2025,77616,Charlie May,Michigan,False,unclassified,0,0,0.013271117,0.0061438735
-2025,78235,Sam Walters,Michigan,False,main,0,0,0.74375316,0.32083929
-2025,73746,Szymon Zapala,Michigan St.,False,main,0,0,0.71150818,0.43918353
-2025,74764,Frankie Fidler,Michigan St.,False,main,1,0,0.86443611,0.47642548
-2025,72824,Femi Odukale,Minnesota,False,main,1,1,0.75848991,0.4571467
-2025,72897,Lu'cye Patterson,Minnesota,False,main,1,0,0.86492225,0.62081755
-2025,75428,Trey Edmonds,Minnesota,False,main,0,0,0.31981528,0.13744835
-2025,76448,Frank Mitchell,Minnesota,False,main,0,0,0.6483917,0.31021924
-2025,76856,Brennan Rigsby,Minnesota,False,main,1,0,0.71487569,0.34202812
-2025,73303,Ja'Von Benson,Mississippi,False,limited,0,0,0.653453,0.27254357
-2025,73531,Dre Davis,Mississippi,False,main,1,1,0.89234476,0.59054708
-2025,73808,Mikeal Brown-Jones,Mississippi,False,main,0,0,0.83577255,0.43711478
-2025,74341,Sean Pedulla,Mississippi,False,main,1,1,0.9115871,0.6543123
-2025,74980,Davon Barnes,Mississippi,False,main,1,0,0.73224547,0.38718361
-2025,76509,Malik Dia,Mississippi,False,main,1,1,0.7998099,0.35045667
-2025,75084,RJ Melendez,Mississippi St.,False,main,1,0,0.88612385,0.41212703
-2025,75739,Claudell Harris Jr.,Mississippi St.,False,main,1,1,0.82160628,0.47916596
-2025,76747,Jeremy Foumena,Mississippi St.,False,limited,0,0,0.47046874,0.19043973
-2025,76836,Riley Kugel,Mississippi St.,False,main,1,1,0.76888729,0.46317651
-2025,77468,Kanye Clary,Mississippi St.,False,main,0,0,0.85810101,0.57281671
-2025,78090,Michael Nwoko,Mississippi St.,False,limited,1,0,0.46392169,0.15450442
-2025,72931,Jacob Crews,Missouri,False,main,0,0,0.70311606,0.41006171
-2025,73005,Marques Warrick,Missouri,False,main,0,0,0.78725861,0.43388986
-2025,73224,Josh Gray,Missouri,False,limited,1,1,0.59667415,0.21492257
-2025,73558,Tony Perkins,Missouri,False,main,1,0,0.90789473,0.60057267
-2025,76380,Mark Mitchell,Missouri,False,main,1,1,0.8443232,0.54769057
-2025,74530,Dontrez Styles,N.C. State,True,main,1,0,0.63050629,0.36771524
-2025,75639,Brandon Huntley-Hatfield,N.C. State,True,main,1,0,0.71037554,0.44271319
-2025,77837,Marcus Hill,N.C. State,True,main,1,1,0.71184477,0.33850872
-2025,72704,Rollie Worster,Nebraska,False,main,1,1,0.79491091,0.47577608
-2025,72754,Braxton Meah,Nebraska,False,main,0,0,0.62923245,0.31439547
-2025,75339,Andrew Morgan,Nebraska,False,main,1,0,0.59377149,0.28020207
-2025,77279,Connor Essegian,Nebraska,False,limited,1,1,0.73610485,0.39341979
-2025,78397,Gavin Griffiths,Nebraska,False,main,0,0,0.59279353,0.28361862
-2025,79168,Berke Buyuktuncel,Nebraska,False,limited,1,0,0.41396037,0.16281983
-2025,71830,Tyzhaun Claude,North Carolina,True,main,0,0,0.74474788,0.41547043
-2025,76160,Ven-Allen Lubin,North Carolina,True,main,1,1,0.65451238,0.37066068
-2025,77016,Cade Tyson,North Carolina,True,main,0,0,0.82408733,0.41248938
-2025,65938,Keenan Fitzmorris,Northwestern,False,main,0,0,0.6104896,0.32280274
-2025,72589,Jalen Leach,Northwestern,False,main,1,1,0.8197304,0.46591201
-2025,74604,Nikita Konstantynovskyi,Notre Dame,True,main,0,0,0.5487811,0.25854471
-2025,75141,Burke Chebuhar,Notre Dame,True,main,0,0,0.46939715,0.2361453
-2025,75659,Matt Allocco,Notre Dame,True,main,1,1,0.77254706,0.37942412
-2025,73431,Micah Parrish,Ohio St.,False,limited,1,1,0.89258281,0.54152446
-2025,74192,Meechie Johnson,Ohio St.,False,main,0,0,0.9182231,0.66339788
-2025,79253,Aaron Bradshaw,Ohio St.,False,limited,0,0,0.52571177,0.2684485
-2025,79355,Sean Stewart,Ohio St.,False,limited,1,1,0.78327587,0.44803102
-2025,71735,Brycen Goodine,Oklahoma,False,main,1,1,0.705274,0.34638403
-2025,72862,Kobe Elvis,Oklahoma,False,main,1,1,0.73069901,0.38833306
-2025,73566,Duke Miles,Oklahoma,False,main,1,0,0.87439204,0.54492993
-2025,75523,Glenn Taylor Jr.,Oklahoma,False,main,1,1,0.84156748,0.46656027
-2025,76128,Mohamed Wague,Oklahoma,False,limited,0,0,0.87233648,0.50695028
-2025,71117,Brandon Newman,Oklahoma St.,False,main,1,1,0.76128602,0.39317496
-2025,72617,Abou Ousmane,Oklahoma St.,False,main,1,1,0.77963807,0.34710556
-2025,72665,Pat Suemnick,Oklahoma St.,False,main,0,0,0.56713552,0.22118181
-2025,73528,Davonte Davis,Oklahoma St.,False,main,0,0,0.61555201,0.33769761
-2025,74480,Marchelus Avery,Oklahoma St.,False,main,1,0,0.87912566,0.43821838
-2025,75576,Khalil Brantley,Oklahoma St.,False,main,1,0,0.82293634,0.5723364
-2025,76157,Arturo Dean,Oklahoma St.,False,main,1,1,0.83582881,0.49085486
-2025,77243,Robert Jennings,Oklahoma St.,False,limited,1,0,0.68508743,0.32938097
-2025,72601,Ra'Heim Moss,Oregon,False,main,0,0,0.81935685,0.58811195
-2025,73140,TJ Bamba,Oregon,False,main,1,1,0.86363588,0.53255436
-2025,73556,Supreme Cook,Oregon,False,main,0,0,0.65917746,0.27786294
-2025,73716,Brandon Angel,Oregon,False,main,1,0,0.74136931,0.46608317
-2025,78313,Drew Carter,Oregon,False,unclassified,0,0,0.5404223,0.24170971
-2025,76700,Yanic Konan Niederhauser,Penn St.,False,main,1,1,0.34765931,0.14817803
-2025,77967,Eli Rice,Penn St.,False,limited,0,0,0.50780817,0.25431906
-2025,78000,Kachi Nzeh,Penn St.,False,limited,0,0,0.43107775,0.1552746
-2025,78175,Freddie Dilione V,Penn St.,False,under_250,1,0,0.4370535,0.18983234
-2025,71297,Damian Dunn,Pittsburgh,True,main,0,0,0.83300549,0.4371012
-2025,76838,Cameron Corhen,Pittsburgh,True,main,1,0,0.6731713,0.27513947
-2025,72732,Tyson Acuff,Rutgers,False,main,1,0,0.75173606,0.43521646
-2025,74754,Zach Martini,Rutgers,False,main,1,1,0.55756317,0.27383822
-2025,76012,Jordan Derkack,Rutgers,False,main,1,0,0.8040491,0.49122952
-2025,78608,PJ Hayes,Rutgers,False,main,0,0,0.61671703,0.3028907
-2025,73105,Matt Cross,SMU,True,main,1,1,0.92460779,0.47050523
-2025,73764,Tibet Gorener,SMU,True,main,0,0,0.44058871,0.16522144
-2025,74782,AJ George,SMU,True,main,0,0,0.59606416,0.34762837
-2025,75534,Boopie Miller,SMU,True,unclassified,1,1,0.8897983,0.4033125
-2025,75684,Jerrell Colbert,SMU,True,limited,0,0,0.6280111,0.31205768
-2025,75689,Kario Oquendo,SMU,True,main,1,0,0.82499653,0.43926165
-2025,77014,Yohan Traore,SMU,True,main,1,0,0.43268336,0.17359567
-2025,73768,Nick Pringle,South Carolina,False,main,1,0,0.67797429,0.37393512
-2025,74512,Jamarii Thomas,South Carolina,False,main,1,0,0.89811563,0.6101209
-2025,78944,Jordan Butler,South Carolina,False,limited,0,0,0.28512586,0.11214635
-2025,75267,Jaylen Blakes,Stanford,True,limited,1,1,0.81597892,0.50567328
-2025,77105,Chisom Okpara,Stanford,True,main,1,0,0.71830657,0.35636949
-2025,77184,Oziyah Sellers,Stanford,True,main,1,1,0.68043113,0.27542982
-2025,79165,Derin Saran,Stanford,True,main,0,0,0.87674633,0.49949634
-2025,72769,Eddie Lampkin,Syracuse,True,main,1,0,0.74416626,0.50492998
-2025,73356,Jyare Davis,Syracuse,True,main,1,0,0.82984609,0.54996067
-2025,75546,Jaquan Carlos,Syracuse,True,main,1,0,0.82023897,0.50713788
-2025,75693,Lucas Taylor,Syracuse,True,main,1,1,0.54449431,0.24408739
-2025,71806,Brendan Wenzel,TCU,False,main,1,0,0.6890969,0.45222037
-2025,74298,Frankie Collins,TCU,False,main,0,0,0.90852985,0.52169547
-2025,74511,Trazarien White,TCU,False,main,1,1,0.78191225,0.36583631
-2025,75585,Noah Reynolds,TCU,False,main,1,0,0.85566542,0.43951724
-2025,78598,Vasean Allette,TCU,False,main,1,0,0.6788827,0.38677028
-2025,72705,Darlinstone Dubar,Tennessee,False,main,0,0,0.85302522,0.53627887
-2025,72930,Chaz Lanier,Tennessee,False,main,1,1,0.8043361,0.40875137
-2025,74703,Igor Milicic Jr.,Tennessee,False,main,1,1,0.80373901,0.47979751
-2025,76612,Felix Okpara,Tennessee,False,main,1,1,0.76585381,0.39765757
-2025,72706,Julian Larry,Texas,False,main,1,1,0.84816172,0.57549274
-2025,72760,Tramon Mark,Texas,False,main,1,0,0.82009981,0.5424963
-2025,73616,Jayson Kent,Texas,False,main,0,0,0.79372941,0.53855945
-2025,75009,Arthur Kaluma,Texas,False,main,1,1,0.86042701,0.56942415
-2025,76697,Jordan Pope,Texas,False,main,1,0,0.83895023,0.52990939
-2025,73795,C.J. Wilcher,Texas A&M,False,main,0,0,0.86900361,0.51023499
-2025,74622,Zhuric Phelps,Texas A&M,False,main,1,1,0.88526804,0.6395885
-2025,76236,Pharrel Payne,Texas A&M,False,main,1,1,0.7387961,0.4005813
-2025,74386,Elijah Hawkins,Texas Tech,False,main,1,1,0.89349232,0.59104547
-2025,76924,Federiko Federiko,Texas Tech,False,main,1,1,0.72484036,0.46706678
-2025,77623,Corbin Green,Texas Tech,False,under_250,0,0,0.38874108,0.1895255
-2025,78506,JT Toppin,Texas Tech,False,main,1,1,0.89547634,0.61897894
-2025,78947,Kevin Overton,Texas Tech,False,main,1,1,0.71092191,0.41967345
-2025,72772,Jordan Ivy-Curry,UCF,False,main,1,1,0.83899808,0.38473143
-2025,74791,Benny Williams,UCF,False,limited,0,0,0.66367758,0.30725003
-2025,75221,"Dallan ""Deebo"" Coleman",UCF,False,main,1,1,0.77180548,0.37203963
-2025,76060,Keyshawn Hall,UCF,False,main,1,0,0.77758244,0.44300109
-2025,76251,Rokas Jocius,UCF,False,main,0,0,0.44681226,0.22313271
-2025,78094,JJ Taylor,UCF,False,unclassified,0,0,0.012236373,0.0043912365
-2025,73787,Dominick Harris,UCLA,False,main,0,0,0.62415479,0.30654363
-2025,75410,Kobe Johnson,UCLA,False,main,1,1,0.84988229,0.4218028
-2025,75881,William Kyle III,UCLA,False,main,0,0,0.74260127,0.46685768
-2025,76976,Skyy Clark,UCLA,False,main,1,1,0.6728428,0.25231707
-2025,77100,Tyler Bilodeau,UCLA,False,main,1,1,0.74425428,0.46382677
-2025,78601,Eric Dailey Jr.,UCLA,False,main,1,1,0.80186337,0.46005392
-2025,70767,Josh Cohen,USC,False,main,0,0,0.87453472,0.54980144
-2025,71003,Rashaun Agee,USC,False,main,1,1,0.77881378,0.46939603
-2025,72888,Bryce Pope,USC,False,main,0,0,0.76513432,0.42169627
-2025,73404,Chibuzo Agbo,USC,False,main,1,1,0.84547223,0.57366787
-2025,73576,Terrance Williams II,USC,False,main,0,0,0.7736809,0.45121557
-2025,74701,Matt Knowling,USC,False,main,0,0,0.76446685,0.43450174
-2025,75037,Clark Slajchert,USC,False,main,0,0,0.71402149,0.35068022
-2025,75167,Saint Thomas,USC,False,main,1,0,0.88139875,0.63679302
-2025,77328,Desmond Claude,USC,False,main,1,1,0.84826303,0.61285313
-2025,77913,Kevin Patton Jr.,USC,False,main,0,0,0.7110642,0.31657553
-2025,72345,Mason Madsen,Utah,False,main,0,0,0.76644711,0.46075167
-2025,73697,Caleb Lohner,Utah,False,limited,0,0,0.70538576,0.36327038
-2025,75895,Ezra Ausar,Utah,False,main,1,1,0.64634091,0.27778064
-2025,76015,Mike Sharavjamts,Utah,False,main,1,1,0.7685285,0.44711929
-2025,76510,Zach Keller,Utah,False,limited,0,0,0.39816284,0.16491177
-2025,78686,Miro Little,Utah,False,limited,1,0,0.61030511,0.31558126
-2025,78899,Keanu Dawes,Utah,False,main,1,0,0.44131797,0.21114602
-2025,72616,Grant Huffman,Vanderbilt,False,main,1,1,0.87067907,0.5759545
-2025,73402,A.J. Hoggard,Vanderbilt,False,main,1,1,0.94225992,0.67934605
-2025,73632,Hollman Smith,Vanderbilt,False,under_250,0,0,0.02105851,0.0070506853
-2025,74615,Chris Manon,Vanderbilt,False,main,1,0,0.95312962,0.66543549
-2025,75100,Devin McGlockton,Vanderbilt,False,main,1,1,0.78532742,0.4937187
-2025,76582,MJ Collins,Vanderbilt,False,main,1,0,0.65903418,0.38615347
-2025,76761,Tyler Nickel,Vanderbilt,False,main,1,0,0.76985939,0.3276407
-2025,77709,Jaylen Carey,Vanderbilt,False,main,1,0,0.78697946,0.45289998
-2025,78641,Jason Edwards,Vanderbilt,False,main,1,1,0.8499792,0.49209418
-2025,77501,Elijah Saunders,Virginia,True,limited,1,0,0.75722989,0.43194437
-2025,79256,Dai Dai Ames,Virginia,True,main,1,1,0.58472485,0.32078553
-2025,79356,TJ Power,Virginia,True,limited,0,0,0.47074182,0.26852384
-2025,73434,Connor Serven,Virginia Tech,True,main,0,0,0.33054312,0.13000997
-2025,74820,Ben Burnham,Virginia Tech,True,main,1,0,0.83593375,0.36470759
-2025,77026,Tobi Lawal,Virginia Tech,True,unclassified,1,0,0.79081193,0.25994616
-2025,77733,Rodney Brown Jr.,Virginia Tech,True,limited,0,0,0.49269489,0.18999816
-2025,77711,Omaha Biliew,Wake Forest,True,under_250,0,0,0.35895211,0.17257943
-2025,78028,Ty-Laur Johnson,Wake Forest,True,main,1,0,0.73894834,0.34751722
-2025,78359,Tre'Von Spillers,Wake Forest,True,main,1,1,0.75739763,0.47615983
-2025,78843,Davin Cosby Jr.,Wake Forest,True,limited,0,0,0.57959705,0.30977238
-2025,79150,Churchill Abass,Wake Forest,True,main,0,0,0.32498414,0.12725226
-2025,72240,DJ Davis,Washington,False,main,1,0,0.92207469,0.60995271
-2025,72455,Luis Kortright,Washington,False,main,0,0,0.7255177,0.28903279
-2025,72493,Tyree Ihenacho,Washington,False,main,1,0,0.65273447,0.28637735
-2025,74950,Great Osobor,Washington,False,main,1,1,0.90713252,0.60202015
-2025,76207,KC Ibekwe,Washington,False,main,0,0,0.51206684,0.2624055
-2025,77196,Mekhi Mason,Washington,False,main,1,0,0.64403972,0.30312159
-2025,78725,Tyler Harris,Washington,False,main,1,0,0.32143458,0.11234327
-2025,71423,Joseph Yesufu,West Virginia,False,limited,1,0,0.35307562,0.15781138
-2025,72731,Toby Okani,West Virginia,False,main,1,0,0.68727073,0.33197658
-2025,72894,Eduardo Andre,West Virginia,False,limited,1,0,0.29697486,0.11628482
-2025,74489,Javon Small,West Virginia,False,main,1,1,0.88677665,0.64067845
-2025,75260,Tucker DeVries,West Virginia,False,main,0,0,0.93872322,0.67820881
-2025,78520,Amani Hansberry,West Virginia,False,under_250,1,1,0.57353719,0.34003252
-2025,71519,John Tonje,Wisconsin,False,under_250,1,1,0.1949089,0.079764347
-2025,76705,Xavier Amos,Wisconsin,False,main,0,0,0.50216394,0.24662978
-2026,77159,Noah Williamson,Alabama,False,main,0,0,0.78492296,0.45936299
-2026,78718,Taylor Bol Bowen,Alabama,False,main,1,0,0.67584716,0.26241045
-2026,128061,Jalil Bethea,Alabama,False,main,0,0,0.26323302,0.078630323
-2026,128203,Keitenn Bristow,Alabama,False,main,0,0,0.5490112,0.22943857
-2026,75846,Evan Nelson,Arizona,False,main,0,0,0.62853417,0.19180919
-2026,76420,Allen Mukeba,Arizona St.,False,unclassified,1,1,0.80190293,0.2905851
-2026,77430,Maurice Odum,Arizona St.,False,unclassified,1,1,0.82777613,0.32574306
-2026,78385,Bryce Ford,Arizona St.,False,main,1,0,0.28238136,0.11109646
-2026,79068,Santiago Trouet,Arizona St.,False,main,1,0,0.52829457,0.22776793
-2026,79160,Marcus Adams Jr.,Arizona St.,False,main,0,0,0.66332058,0.44901904
-2026,73768,Nick Pringle,Arkansas,False,main,1,1,0.77215399,0.48185724
-2026,76875,Malique Ewin,Arkansas,False,main,1,1,0.79737851,0.5463155
-2026,74747,KeShawn Murphy,Auburn,False,main,1,0,0.85971601,0.55192463
-2026,76060,Keyshawn Hall,Auburn,False,main,1,1,0.79581619,0.56886227
-2026,78947,Kevin Overton,Auburn,False,main,1,1,0.74071867,0.50175775
-2026,77962,Tyler Mrus,BYU,False,main,0,0,0.39573837,0.13572844
-2026,77996,Kennard Davis Jr.,BYU,False,main,1,1,0.72429729,0.25358495
-2026,128221,Robert Wright III,BYU,False,main,1,1,0.84689809,0.53027733
-2026,76347,Dan Skillings Jr.,Baylor,False,main,1,1,0.89360782,0.64941645
-2026,76562,Caden Powell,Baylor,False,main,1,1,0.65204855,0.36876304
-2026,76688,Michael Rataj,Baylor,False,main,1,0,0.80044764,0.55128085
-2026,76927,JJ White,Baylor,False,main,0,0,0.80175985,0.52607839
-2026,78279,Cameron Carr,Baylor,False,under_250,1,1,0.4510379,0.28305258
-2026,79095,Will Kuykendall,Baylor,False,unclassified,0,0,0.00053598877,0.00021476688
-2026,126954,Obi Agbim,Baylor,False,main,1,1,0.83692067,0.41912484
-2026,127874,Isaac Williams,Baylor,False,main,1,0,0.49075864,0.19677264
-2026,76495,Aidan Shaw,Boston College,True,limited,1,0,0.53541413,0.36057001
-2026,77736,Boden Kapke,Boston College,True,main,1,0,0.38204156,0.1630424
-2026,78800,Chase Forte,Boston College,True,limited,1,0,0.87868182,0.55357944
-2026,127160,Jason Asemota,Boston College,True,under_250,0,0,0.40371357,0.20894448
-2026,73443,Nolan Dorsey,California,True,main,0,0,0.68588892,0.30590728
-2026,74841,Milos Ilic,California,True,main,1,0,0.76476906,0.42286635
-2026,75022,John Camden,California,True,main,1,1,0.59766096,0.30323267
-2026,77130,Chris Bell,California,True,main,1,0,0.6533809,0.244403
-2026,78817,Dhiaukuei Manyiel Dut,California,True,under_250,0,0,0.011988931,0.0035532237
-2026,79256,Dai Dai Ames,California,True,main,1,0,0.59695924,0.3210359
-2026,126652,Mantas Kocanas,California,True,unclassified,0,0,0.08702411,0.044865608
-2026,126817,Justin Pippen,California,True,limited,1,0,0.53570956,0.24879317
-2026,127544,Sammie Yeanay,California,True,unclassified,0,0,0.0081046834,0.0035623499
-2026,73474,Jalen Celestine,Cincinnati,False,main,1,1,0.63074877,0.4618878
-2026,73770,Kerr Kriisa,Cincinnati,False,limited,0,0,0.78214944,0.46332814
-2026,76839,Baba Miller,Cincinnati,False,main,1,1,0.7944857,0.55495644
-2026,76978,Sencire Harris,Cincinnati,False,main,1,1,0.86142124,0.60853994
-2026,77392,Grant Darbyshire,Cincinnati,False,unclassified,0,0,0.0053800756,0.002155758
-2026,128312,Moustapha Thiam,Cincinnati,False,main,1,1,0.59285771,0.41833635
-2026,75126,Nick Davidson,Clemson,True,main,1,0,0.85588322,0.35196557
-2026,76129,Jestin Porter,Clemson,True,main,1,1,0.77135597,0.53963276
-2026,76363,Efrem Johnson,Clemson,True,main,1,1,0.6197404,0.34285425
-2026,77157,RJ Godfrey,Clemson,True,main,1,1,0.73160603,0.42307599
-2026,77806,Jake Wahlin,Clemson,True,main,1,1,0.65906579,0.45155199
-2026,79159,Carter Welling,Clemson,True,main,1,0,0.79403863,0.42509783
-2026,76101,Barrington Hargress,Colorado,False,main,1,0,0.90045674,0.47134399
-2026,76520,Jack Scott,Duke,True,limited,0,0,0.17371415,0.051295637
-2026,76519,Xaivian Lee,Florida,False,main,1,1,0.92679758,0.60735086
-2026,78980,Alex Kovatchev,Florida,False,under_250,0,0,0.19271985,0.076943203
-2026,127052,Boogie Fland,Florida,False,main,1,1,0.84561589,0.61999611
-2026,74901,Robert McCray V,Florida St.,True,main,1,1,0.90518731,0.36770736
-2026,76426,Kobe MaGee,Florida St.,True,main,1,0,0.68603599,0.38798448
-2026,76910,Lajae Jones,Florida St.,True,main,1,1,0.73449852,0.51305477
-2026,77164,Chauncey Wiggins,Florida St.,True,main,1,0,0.67537349,0.33848799
-2026,77637,Shahid Muhammad,Florida St.,True,limited,0,0,0.369656,0.14677197
-2026,126649,Martin Somerville,Florida St.,True,main,1,1,0.54474668,0.18741947
-2026,77515,Justin Bailey,Georgia,False,main,0,0,0.70940979,0.40120343
-2026,78140,Jordan Ross,Georgia,False,main,1,1,0.83727256,0.51123693
-2026,79236,Marcus Millender,Georgia,False,main,1,1,0.78841703,0.45352085
-2026,127334,Jeremiah Wilkinson,Georgia,False,main,1,0,0.68497506,0.4643464
-2026,128236,Kanon Catchings,Georgia,False,main,1,1,0.71244517,0.46982693
-2026,76342,Chas Kelley III,Georgia Tech,True,main,1,0,0.50041095,0.1968895
-2026,76436,Lamar Washington,Georgia Tech,True,main,1,0,0.78490808,0.27718599
-2026,77327,Kam Craft,Georgia Tech,True,main,1,0,0.52719966,0.28960502
-2026,128229,Peyton Marshall,Georgia Tech,True,under_250,0,0,0.19329301,0.099042331
-2026,78703,Kalifa Sakho,Houston,False,main,0,0,0.41134118,0.17735696
-2026,78304,Zvonimir Ivisic,Illinois,False,main,1,1,0.85387939,0.58667446
-2026,79156,Andrej Stojakovic,Illinois,False,main,1,1,0.77536685,0.52562323
-2026,75260,Tucker DeVries,Indiana,False,limited,1,1,0.84991519,0.59902672
-2026,75261,Conor Enright,Indiana,False,main,1,1,0.64525152,0.33016534
-2026,76739,Reed Bailey,Indiana,False,main,1,1,0.82620929,0.5066603
-2026,76860,Lamar Wilkerson,Indiana,False,main,1,1,0.81290092,0.52575997
-2026,77216,Sam Alexis,Indiana,False,limited,1,0,0.72371192,0.3398747
-2026,78339,Tayton Conerway,Indiana,False,main,1,1,0.95466984,0.70273943
-2026,78464,Nick Dorn,Indiana,False,under_250,1,0,0.47386844,0.26045202
-2026,78552,Jasai Miles,Indiana,False,main,0,0,0.56302551,0.19450813
-2026,76484,Brendan Hausen,Iowa,False,main,0,0,0.79488252,0.55759663
-2026,78063,Alvaro Folgueiras,Iowa,False,main,1,1,0.90405172,0.65813347
-2026,79002,Kael Combs,Iowa,False,limited,1,0,0.49639762,0.22116763
-2026,79003,Cam Manyawu,Iowa,False,main,1,1,0.78409037,0.51488631
-2026,126572,Tavion Banks,Iowa,False,main,1,1,0.71639811,0.48208194
-2026,126574,Isaia Howard,Iowa,False,limited,1,1,0.67328449,0.43102467
-2026,128048,Bennett Stirtz,Iowa,False,main,1,1,0.94320895,0.68558557
-2026,76095,Eric Mulder,Iowa St.,False,main,0,0,0.46000265,0.15027975
-2026,77881,Blake Buchanan,Iowa St.,False,main,1,1,0.61506443,0.28004144
-2026,127308,Dominick Nelson,Iowa St.,False,main,0,0,0.7213622,0.35298822
-2026,76885,Jayden Dawson,Kansas,False,main,0,0,0.78308015,0.53028056
-2026,77181,Tre White,Kansas,False,main,1,0,0.84996549,0.56738152
-2026,79381,Melvin Council Jr.,Kansas,False,main,1,1,0.8987013,0.64711719
-2026,74520,Khamari McGriff,Kansas St.,False,main,1,0,0.75196938,0.50035467
-2026,75301,Nate Johnson,Kansas St.,False,main,1,1,0.84763864,0.36505346
-2026,76719,PJ Haggerty,Kansas St.,False,main,1,0,0.92992604,0.67593068
-2026,78942,Abdi Bashir Jr.,Kansas St.,False,main,0,0,0.63370144,0.29472113
-2026,127648,Marcus Johnson,Kansas St.,False,main,0,0,0.59841363,0.33088288
-2026,75954,Denzel Aberdeen,Kentucky,False,main,1,1,0.76805202,0.56556866
-2026,77765,Jaland Lowe,Kentucky,False,main,0,0,0.90604815,0.4955897
-2026,78233,Mouhamed Dioubate,Kentucky,False,main,1,1,0.90082708,0.67958428
-2026,127121,Kam Williams,Kentucky,False,main,0,0,0.56850536,0.32683802
-2026,127470,Jayden Quaintance,Kentucky,False,main,0,0,0.8089731,0.58318244
-2026,73329,PJ Carter,LSU,False,main,0,0,0.5689149,0.37274416
-2026,75466,Pablo Tamba,LSU,False,main,1,1,0.61886157,0.27599461
-2026,75920,Max Mackinnon,LSU,False,main,1,1,0.66181563,0.40430269
-2026,76482,Rashad King,LSU,False,main,1,0,0.82741368,0.48902833
-2026,76859,Marquel Sutton,LSU,False,main,1,1,0.73279952,0.30762093
-2026,78090,Michael Nwoko,LSU,False,main,1,0,0.68586592,0.40397224
-2026,78971,Dedan Thomas Jr.,LSU,False,limited,1,1,0.75008532,0.5020724
-2026,75878,Ryan Conwell,Louisville,True,main,1,1,0.8891725,0.68239722
-2026,77300,Isaac McKneely,Louisville,True,main,1,1,0.79689359,0.54521426
-2026,127254,Adrian Wooley,Louisville,True,main,1,1,0.82945812,0.5649687
-2026,75512,Myles Rice,Maryland,False,main,0,0,0.84495585,0.53545916
-2026,76119,David Coit,Maryland,False,main,1,0,0.86491554,0.52364154
-2026,76236,Pharrel Payne,Maryland,False,main,0,0,0.85173117,0.60515175
-2026,77227,Solomon Washington,Maryland,False,main,1,0,0.83531126,0.57663871
-2026,77483,Collin Metcalf,Maryland,False,main,0,0,0.49534613,0.21459829
-2026,77501,Elijah Saunders,Maryland,False,main,1,0,0.63550146,0.28839558
-2026,78071,Isaiah Watts,Maryland,False,main,1,1,0.68005925,0.22848144
-2026,76149,Tre Donaldson,Miami FL,True,main,1,1,0.89449855,0.6896397
-2026,76673,Ernest Udeh Jr.,Miami FL,True,main,1,1,0.84588959,0.59914455
-2026,77045,Malik Reneau,Miami FL,True,main,1,1,0.91694915,0.70714184
-2026,78503,Tru Washington,Miami FL,True,main,1,1,0.87225958,0.6847069
-2026,128232,Marcus Allen,Miami FL,True,limited,0,0,0.42377185,0.15567725
-2026,78229,Aday Mara,Michigan,False,limited,1,1,0.89364339,0.53351453
-2026,78589,Elliot Cadeau,Michigan,False,main,1,1,0.89201868,0.66747696
-2026,78699,Yaxel Lendeborg,Michigan,False,main,1,1,0.94112051,0.71422173
-2026,127577,Morez Johnson Jr.,Michigan,False,main,1,1,0.70624325,0.47714762
-2026,73210,Trey Fort,Michigan St.,False,main,0,0,0.68002262,0.44619995
-2026,127630,Divine Ugochukwu,Michigan St.,False,main,0,0,0.27285997,0.08284883
-2026,74410,Robert Vaihola,Minnesota,False,main,0,0,0.68476769,0.29802682
-2026,76708,Langston Reynolds,Minnesota,False,main,1,0,0.76947699,0.51418233
-2026,77016,Cade Tyson,Minnesota,False,limited,1,0,0.53803971,0.28746341
-2026,78458,Jaylen Crocker-Johnson,Minnesota,False,main,1,0,0.7391116,0.54709533
-2026,79309,Bobby Durkin,Minnesota,False,main,1,0,0.76519186,0.34539965
-2026,127102,Nehemiah Turner,Minnesota,False,limited,0,0,0.44750329,0.14380831
-2026,128126,Chansey Willis Jr.,Minnesota,False,main,0,0,0.77257575,0.41927317
-2026,74886,Kezza Giffa,Mississippi,False,main,0,0,0.75025085,0.51359597
-2026,76080,Koren Johnson,Mississippi,False,unclassified,0,0,0.54400364,0.25778322
-2026,76604,AJ Storr,Mississippi,False,main,1,0,0.70792616,0.28405455
-2026,77735,Augusto Cassia,Mississippi,False,under_250,0,0,0.46616432,0.24065951
-2026,78447,James Scott,Mississippi,False,main,1,1,0.77295803,0.56328344
-2026,78780,Corey Chest,Mississippi,False,main,0,0,0.64046656,0.29177554
-2026,127603,Travis Perry,Mississippi,False,limited,1,1,0.34933738,0.16162221
-2026,72656,Quincy Ballard,Mississippi St.,False,main,1,1,0.66145921,0.45632827
-2026,76084,Achor Achor,Mississippi St.,False,under_250,1,0,0.47619469,0.16964649
-2026,76457,Brandon Walker,Mississippi St.,False,main,0,0,0.79678805,0.49735281
-2026,76977,Jayden Epps,Mississippi St.,False,main,1,0,0.75689862,0.40055451
-2026,126545,Amier Ali,Mississippi St.,False,main,0,0,0.32102655,0.13109879
-2026,127268,Ja'Borri McGhee,Mississippi St.,False,main,1,1,0.65452609,0.44218027
-2026,76000,Luke Northweather,Missouri,False,limited,0,0,0.44064697,0.26577184
-2026,76153,Jevon Porter,Missouri,False,main,0,0,0.77633944,0.34624832
-2026,77491,Shawn Phillips Jr.,Missouri,False,main,1,1,0.48247392,0.16482645
-2026,78470,Sebastian Mack,Missouri,False,main,0,0,0.85794971,0.58116925
-2026,73247,Alyn Breed,N.C. State,True,unclassified,0,0,0.70396477,0.40812932
-2026,75050,Scottie Ebube,N.C. State,True,limited,0,0,0.43808198,0.17394051
-2026,75953,Darrion Williams,N.C. State,True,main,1,0,0.95087421,0.71505818
-2026,76160,Ven-Allen Lubin,N.C. State,True,main,1,0,0.75271421,0.54035938
-2026,76308,Quadir Copeland,N.C. State,True,main,1,1,0.80852617,0.43659716
-2026,77223,Tre Holloman,N.C. State,True,main,1,0,0.91670612,0.67855198
-2026,77292,Terrance Arceneaux,N.C. State,True,main,0,0,0.90383779,0.69982725
-2026,78131,Jerry Deng,N.C. State,True,main,0,0,0.63028771,0.36778071
-2026,73424,Jared Garcia,Nebraska,False,limited,0,0,0.64068586,0.20489874
-2026,75877,Kendall Blue,Nebraska,False,main,0,0,0.7045695,0.47711528
-2026,76314,Ugnius Jarusevicius,Nebraska,False,main,0,0,0.56094828,0.30347984
-2026,77511,Jamarques Lawrence,Nebraska,False,main,1,1,0.61427046,0.19902323
-2026,78950,Pryce Sandfort,Nebraska,False,main,1,1,0.6116417,0.41107239
-2026,76607,Henri Veesaar,North Carolina,True,main,1,1,0.81116478,0.62593754
-2026,78232,Jarin Stevenson,North Carolina,True,main,1,1,0.71788876,0.52848243
-2026,78781,Jaydon Young,North Carolina,True,main,0,0,0.55954017,0.22569711
-2026,79180,Kyan Evans,North Carolina,True,main,1,1,0.7895216,0.58765242
-2026,127570,Jonathan Powell,North Carolina,True,main,1,0,0.64535149,0.36530144
-2026,128285,Ivan Matlekovic,North Carolina,True,unclassified,0,0,0.010719464,0.0048210594
-2026,78838,Jayden Reid,Northwestern,False,main,1,0,0.80890324,0.29149916
-2026,79189,Arrinten Page,Northwestern,False,limited,1,0,0.72702258,0.4057759
-2026,127508,Max Green,Northwestern,False,main,0,0,0.51903521,0.19533777
-2026,73350,Carson Towt,Notre Dame,True,main,1,0,0.75326744,0.4200945
-2026,72891,Brandon Noel,Ohio St.,False,main,0,0,0.73643905,0.3544047
-2026,73516,Puff Johnson,Ohio St.,False,limited,0,0,0.64927409,0.42727714
-2026,76887,Christoph Tilly,Ohio St.,False,main,1,1,0.88088447,0.5966077
-2026,77756,Gabe Cupps,Ohio St.,False,unclassified,0,0,0.29185257,0.13677625
-2026,72421,Nijel Pack,Oklahoma,False,limited,1,1,0.6505502,0.41135202
-2026,77424,Tae Davis,Oklahoma,False,main,1,1,0.73923246,0.49940562
-2026,78767,Xzayvier Brown,Oklahoma,False,main,1,0,0.89658139,0.64814112
-2026,127113,Derrion Reid,Oklahoma,False,limited,1,0,0.66189747,0.44590319
-2026,72638,Anthony Roy,Oklahoma St.,False,limited,1,0,0.77741558,0.48525654
-2026,74465,Parsa Fallah,Oklahoma St.,False,main,1,1,0.53661212,0.34653752
-2026,77468,Kanye Clary,Oklahoma St.,False,under_250,1,0,0.56004317,0.3028924
-2026,77932,Isaiah Coleman,Oklahoma St.,False,main,1,0,0.7984587,0.31281714
-2026,78238,Christian Coleman,Oklahoma St.,False,main,1,1,0.61658231,0.31130218
-2026,78969,Jaylen Curry,Oklahoma St.,False,main,1,1,0.7784151,0.33562733
-2026,127960,Vyctorius Miller,Oklahoma St.,False,main,1,0,0.65171599,0.42205295
-2026,74380,Miles Stewart,Oregon,False,limited,0,0,0.2597137,0.099423749
-2026,77902,Takai Simpkins,Oregon,False,unclassified,1,1,0.62451314,0.22402653
-2026,78136,Devon Pryor,Oregon,False,limited,0,0,0.34058057,0.22786776
-2026,79355,Sean Stewart,Oregon,False,main,1,0,0.68154937,0.4053061
-2026,76340,Josh Reed,Penn St.,False,main,1,0,0.55480775,0.25231992
-2026,78373,Sasa Ciani,Penn St.,False,main,0,0,0.70416282,0.38187664
-2026,76139,Barry Dunning Jr.,Pittsburgh,True,main,1,0,0.67498284,0.45103915
-2026,76857,Damarco Minor,Pittsburgh,True,main,1,1,0.86163341,0.60442125
-2026,127736,Nojus Indrusaitis,Pittsburgh,True,under_250,1,0,0.13325539,0.062344892
-2026,74678,Liam Murphy,Purdue,False,main,0,0,0.62606512,0.29166036
-2026,79380,Oscar Cluff,Purdue,False,main,1,1,0.91615486,0.63203802
-2026,76243,Darren Buchanan Jr.,Rutgers,False,main,1,0,0.73705344,0.40154534
-2026,77981,Tariq Francis,Rutgers,False,main,1,1,0.80051209,0.36964273
-2026,78193,Baye Fall,Rutgers,False,under_250,0,0,0.13641901,0.045001723
-2026,73069,Jaron Pierre Jr.,SMU,True,main,1,1,0.84301649,0.4825904
-2026,77594,Corey Washington,SMU,True,main,1,1,0.79026475,0.52807319
-2026,78235,Sam Walters,SMU,True,limited,0,0,0.59363404,0.39991588
-2026,74192,Meechie Johnson,South Carolina,False,limited,1,0,0.60311132,0.32222982
-2026,74422,Kobe Knox,South Carolina,False,main,1,0,0.61302153,0.34044991
-2026,76015,Mike Sharavjamts,South Carolina,False,main,1,0,0.79468766,0.54447189
-2026,77011,Christ Essandoko,South Carolina,False,limited,0,0,0.52786915,0.2361152
-2026,79075,Elijah Strong,South Carolina,False,main,1,0,0.54871781,0.15991239
-2026,127042,Nordin Kapic,South Carolina,False,main,0,0,0.67314384,0.40081719
-2026,75048,Bryce Zephir,Syracuse,True,main,0,0,0.27108019,0.080974354
-2026,75881,William Kyle III,Syracuse,True,limited,1,0,0.74317308,0.3398053
-2026,77777,Ibrahim Souare,Syracuse,True,main,0,0,0.33531089,0.15275664
-2026,77779,Naithan George,Syracuse,True,main,1,1,0.85064907,0.61493652
-2026,78635,Nate Kingz,Syracuse,True,main,1,1,0.62708778,0.43459498
-2026,127343,Tyler Betsey,Syracuse,True,limited,1,0,0.44287986,0.20720585
-2026,75892,Jayden Pierre,TCU,False,main,1,1,0.76098236,0.51409927
-2026,76784,Tanner Toolson,TCU,False,main,1,0,0.74631031,0.50519695
-2026,78954,Brock Harding,TCU,False,main,1,1,0.82346863,0.50112871
-2026,126747,Liutauras Lelevicius,TCU,False,main,1,1,0.58142764,0.40295082
-2026,128380,Vianney Salatchoum,TCU,False,main,0,0,0.42200138,0.17020703
-2026,76218,Ja'Kobi Gillespie,Tennessee,False,main,1,1,0.95791011,0.75272089
-2026,76897,Amaree Abram,Tennessee,False,main,0,0,0.72548528,0.38791714
-2026,77709,Jaylen Carey,Tennessee,False,main,1,1,0.65475539,0.34116091
-2026,76133,Camden Heide,Texas,False,main,1,0,0.66910762,0.43809263
-2026,77677,Simeon Wilcher,Texas,False,main,1,1,0.83016904,0.56075259
-2026,77688,Brandon Taylor,Texas,False,unclassified,0,0,0.067550751,0.026658661
-2026,78002,Dailyn Swain,Texas,False,main,1,1,0.85719243,0.6348177
-2026,128385,Matas Vokietaitis,Texas,False,main,1,1,0.50205028,0.17838279
-2026,71003,Rashaun Agee,Texas A&M,False,main,1,1,0.76649043,0.51913061
-2026,75558,Ali Dibba,Texas A&M,False,main,1,1,0.76773626,0.42637286
-2026,75595,Zach Clemence,Texas A&M,False,under_250,1,0,0.63399299,0.35333577
-2026,76315,Jacari Lane,Texas A&M,False,main,1,1,0.84808668,0.57409204
-2026,76924,Federiko Federiko,Texas A&M,False,main,0,0,0.79377483,0.59309933
-2026,77083,Rylan Griffen,Texas A&M,False,main,1,0,0.74070381,0.39990696
-2026,77244,Pop Isaacs,Texas A&M,False,limited,1,0,0.85697531,0.51197535
-2026,77758,Mackenzie Mgbako,Texas A&M,False,main,0,0,0.82255707,0.51161342
-2026,77837,Marcus Hill,Texas A&M,False,main,1,1,0.79438656,0.49791369
-2026,78983,Josh Holloway,Texas A&M,False,main,0,0,0.57523684,0.2295481
-2026,126598,Jamie Vinson,Texas A&M,False,under_250,0,0,0.22037427,0.10154777
-2026,76432,LeJuan Watts,Texas Tech,False,main,1,0,0.83373078,0.44476914
-2026,77018,Tyeree Bryan,Texas Tech,False,main,1,0,0.79156477,0.5585494
-2026,77071,Donovan Atwell,Texas Tech,False,main,1,1,0.64750375,0.36619275
-2026,126845,Josiah Moseley,Texas Tech,False,limited,0,0,0.3242696,0.14095754
-2026,128274,Luke Bamgboye,Texas Tech,False,main,0,0,0.64131895,0.41503689
-2026,71448,Devan Cambridge,UCF,False,under_250,1,1,0.24228291,0.11209307
-2026,74080,Themus Fulks,UCF,False,main,1,1,0.79620639,0.28434873
-2026,76690,George Beale Jr.,UCF,False,main,0,0,0.69200396,0.39135964
-2026,76747,Jeremy Foumena,UCF,False,under_250,0,0,0.29591736,0.13844795
-2026,76836,Riley Kugel,UCF,False,main,1,1,0.79206051,0.58324773
-2026,78133,Chris Johnson,UCF,False,unclassified,1,0,0.35472002,0.14367635
-2026,78230,Kris Parker,UCF,False,limited,0,0,0.33302383,0.15407468
-2026,79248,Jordan Burks,UCF,False,main,1,0,0.38066821,0.17331985
-2026,127090,Carmelo Pacheco,UCF,False,main,1,0,0.44591501,0.15461668
-2026,127729,John Bol,UCF,False,under_250,1,1,0.092923565,0.040393171
-2026,128212,Jamichael Stillwell,UCF,False,main,1,1,0.69003994,0.29408425
-2026,76376,Donovan Dent,UCLA,False,main,1,1,0.94479686,0.70544827
-2026,77571,Steven Jamerson II,UCLA,False,main,0,0,0.5652414,0.23291879
-2026,78292,Jamar Brown,UCLA,False,main,1,0,0.76725063,0.49623473
-2026,79173,Xavier Booker,UCLA,False,limited,1,0,0.72091693,0.33856209
-2026,127032,Anthony Peoples Jr.,UCLA,False,under_250,0,0,0.028076553,0.010966503
-2026,72450,Chad Baker-Mazara,USC,False,main,1,1,0.93541108,0.63561588
-2026,73200,Kam Woods,USC,False,main,1,0,0.79753115,0.39528647
-2026,74439,Ryan Cornish,USC,False,main,0,0,0.89111813,0.39743976
-2026,75286,Jaden Brownell,USC,False,main,0,0,0.8157017,0.52208335
-2026,75895,Ezra Ausar,USC,False,main,1,0,0.72434165,0.49315905
-2026,76583,Rodney Rice,USC,False,main,0,0,0.81927513,0.62875434
-2026,77942,Jordan Marsh,USC,False,main,1,0,0.91327207,0.44520583
-2026,77964,EJ Neal,USC,False,main,0,0,0.50984152,0.21981212
-2026,78008,Gabe Dynes,USC,False,main,0,0,0.54849768,0.28841351
-2026,126518,Jacob Cofie,USC,False,main,1,1,0.72739887,0.39637616
-2026,127531,Amarion Dickerson,USC,False,main,0,0,0.8140058,0.52159265
-2026,74968,James Okonkwo,Utah,False,main,1,0,0.57918455,0.29635988
-2026,77821,Terrence Brown,Utah,False,unclassified,1,0,0.80150928,0.32458969
-2026,78212,Seydou Traore,Utah,False,main,1,0,0.66893723,0.29921478
-2026,79318,Don McHenry,Utah,False,main,1,0,0.8685459,0.53610097
-2026,127574,Jahki Howard,Utah,False,limited,0,0,0.54286818,0.32432104
-2026,128057,Elijah Moore,Utah,False,limited,0,0,0.4681877,0.20467124
-2026,73566,Duke Miles,Vanderbilt,False,main,1,1,0.8928321,0.65726907
-2026,74298,Frankie Collins,Vanderbilt,False,limited,0,0,0.82376596,0.46733973
-2026,76415,Mason Nicholson,Vanderbilt,False,main,0,0,0.62847831,0.43357537
-2026,76760,Jalen Washington,Vanderbilt,False,main,1,1,0.74861469,0.45335124
-2026,77640,AK Okereke,Vanderbilt,False,main,1,1,0.8813,0.60013855
-2026,78725,Tyler Harris,Vanderbilt,False,main,0,0,0.59884774,0.24626466
-2026,73324,Devin Tillis,Virginia,True,main,0,0,0.88019088,0.62108636
-2026,75409,Malik Thomas,Virginia,True,main,1,0,0.9110596,0.52064928
-2026,76114,Jacari White,Virginia,True,main,1,0,0.76693783,0.51916026
-2026,76780,Dallin Hall,Virginia,True,main,1,1,0.83872045,0.61418232
-2026,77028,Ugonna Onyenso,Virginia,True,limited,1,1,0.53560654,0.33025265
-2026,79232,Sam Lewis,Virginia,True,main,1,1,0.48580095,0.26839811
-2026,77980,Jailen Bedford,Virginia Tech,True,limited,1,0,0.71811771,0.32121315
-2026,78520,Amani Hansberry,Virginia Tech,True,main,1,1,0.82057276,0.60739342
-2026,127711,Izaiah Pasha,Virginia Tech,True,main,0,0,0.49444224,0.20574172
-2026,76617,Nate Calmese,Wake Forest,True,main,1,1,0.83341773,0.46080353
-2026,77196,Mekhi Mason,Wake Forest,True,main,1,0,0.66871922,0.44725571
-2026,77834,Myles Colvin,Wake Forest,True,main,1,0,0.64488328,0.34569784
-2026,78845,Cooper Schwieger,Wake Forest,True,main,1,0,0.65534592,0.37389966
-2026,127490,Sebastian Akins,Wake Forest,True,main,1,0,0.63437273,0.21881047
-2026,73714,Jacob Ognacevic,Washington,False,main,0,0,0.72007387,0.49903777
-2026,74904,Quimari Peterson,Washington,False,main,1,0,0.91264103,0.60702054
-2026,77328,Desmond Claude,Washington,False,main,0,0,0.82732141,0.56635583
-2026,79127,Wesley Yates III,Washington,False,main,1,1,0.66727227,0.46225714
-2026,127366,Bryson Tucker,Washington,False,limited,0,0,0.45783106,0.21420093
-2026,127765,Lathan Sommerville,Washington,False,main,0,0,0.50895748,0.23096892
-2026,74350,Chance Moore,West Virginia,False,main,1,0,0.77350279,0.39015164
-2026,74356,Honor Huff,West Virginia,False,main,1,1,0.65449501,0.46327106
-2026,76226,Jackson Fields,West Virginia,False,main,0,0,0.5807232,0.31389653
-2026,76540,Brenen Lorient,West Virginia,False,main,1,0,0.84964443,0.45703678
-2026,76559,Treysen Eaglestaff,West Virginia,False,main,1,1,0.70558462,0.3901413
-2026,76668,Harlan Obioha,West Virginia,False,main,1,1,0.695083,0.41648185
-2026,77900,Jasper Floyd,West Virginia,False,main,1,1,0.7976737,0.46077037
-2026,78220,Morris Ugusuk,West Virginia,False,main,0,0,0.61314331,0.31894612
-2026,73590,Nick Boyd,Wisconsin,False,main,1,1,0.90200985,0.63274464
-2026,76753,Andrew Rohde,Wisconsin,False,main,1,0,0.74916884,0.31882897
-2026,77335,Braeden Carrington,Wisconsin,False,main,1,0,0.66398068,0.27613351
-2026,127877,Austin Rapp,Wisconsin,False,main,1,1,0.62738697,0.26414951
+2025,73223,Clifford Omoruyi,Alabama,False,main,1,1,0.87789433,0.48776969
+2025,73574,Chris Youngblood,Alabama,False,main,1,1,0.87850766,0.54749482
+2025,74965,Houston Mallette,Alabama,False,limited,0,0,0.7856489,0.27725269
+2025,78677,Aden Holloway,Alabama,False,main,1,1,0.8589049,0.42176037
+2025,72644,Liam Lloyd,Arizona,False,main,0,0,0.50369513,0.18888644
+2025,73429,Trey Townsend,Arizona,False,main,1,1,0.82150502,0.58965384
+2025,76494,Jackson Francois,Arizona,False,unclassified,0,0,0.0024942516,0.00083511054
+2025,77448,Tobe Awaka,Arizona,False,main,1,0,0.81276779,0.45637853
+2025,77545,Anthony Dell'Orso,Arizona,False,main,1,1,0.72743255,0.38602862
+2025,74646,Basheer Jihad,Arizona St.,False,main,1,1,0.70376507,0.42604446
+2025,74732,Alston Mason,Arizona St.,False,main,1,0,0.89073163,0.42357609
+2025,77056,Austin Nunez,Arizona St.,False,limited,0,0,0.48985432,0.19267061
+2025,77295,BJ Freeman,Arizona St.,False,main,1,1,0.8253015,0.37845071
+2025,73459,Johnell Davis,Arkansas,False,main,1,1,0.92112003,0.63817544
+2025,73782,Kareem Watkins,Arkansas,False,unclassified,0,0,0.043984495,0.016958021
+2025,75641,Jonas Aidoo,Arkansas,False,main,1,0,0.87116227,0.57588122
+2025,77394,Adou Thiero,Arkansas,False,main,1,1,0.63736041,0.39607578
+2025,78304,Zvonimir Ivisic,Arkansas,False,limited,1,1,0.3389561,0.16175585
+2025,79249,D.J. Wagner,Arkansas,False,main,1,1,0.72545669,0.2676344
+2025,75214,Ja'Heim Hudson,Auburn,False,limited,0,0,0.76796046,0.39610576
+2025,75218,Miles Kelly,Auburn,False,main,1,1,0.82524348,0.54156667
+2025,75364,JP Pegues,Auburn,False,main,0,0,0.91496171,0.41956535
+2025,72860,Mawot Mag,BYU,False,main,1,1,0.76528437,0.31800381
+2025,77257,Keba Keita,BYU,False,main,1,1,0.91237758,0.59678248
+2025,73237,Jeremy Roach,Baylor,False,main,1,1,0.91755108,0.62257465
+2025,73268,Norchad Omier,Baylor,False,main,1,1,0.8820245,0.61517827
+2025,73474,Jalen Celestine,Baylor,False,main,1,1,0.52464907,0.27958391
+2025,74184,Chad Venning,Boston College,True,main,1,0,0.71808289,0.39492107
+2025,74864,Joshua Beadle,Boston College,True,unclassified,1,0,0.64316129,0.28097541
+2025,75311,Roger McFarlane,Boston College,True,main,1,0,0.66041545,0.2476568
+2025,77414,Dion Brown,Boston College,True,main,1,0,0.8032702,0.50737267
+2025,71489,Jovan Blacksher Jr.,California,True,limited,1,1,0.70074204,0.34739625
+2025,73086,Mady Sissoko,California,True,main,1,0,0.75549342,0.35358891
+2025,74744,Christian Tucker,California,True,main,0,0,0.78651687,0.31333372
+2025,76072,Joshua Ola-Joseph,California,True,main,0,0,0.74290043,0.30071659
+2025,76121,DJ Campbell,California,True,unclassified,1,,0.74933477,0.34624026
+2025,76478,BJ Omot,California,True,main,0,0,0.57791202,0.21671789
+2025,76513,Lee Dort,California,True,unclassified,0,0,0.0034950863,0.0013630772
+2025,77622,Rytis Petraitis,California,True,main,1,1,0.7469138,0.40471927
+2025,79156,Andrej Stojakovic,California,True,main,1,1,0.47988732,0.16572185
+2025,75621,Connor Hickman,Cincinnati,False,main,0,0,0.89539567,0.56291628
+2025,76429,Dillon Mitchell,Cincinnati,False,main,1,1,0.88056095,0.60866899
+2025,79189,Arrinten Page,Cincinnati,False,limited,0,0,0.33984242,0.1417422
+2025,72292,Viktor Lakhin,Clemson,True,main,1,1,0.93256362,0.5497412
+2025,72790,Myles Foster,Clemson,True,main,0,0,0.73637804,0.42528547
+2025,75108,Jaeden Zackery,Clemson,True,main,1,1,0.88431332,0.52701481
+2025,77251,Christian Reeves,Clemson,True,unclassified,0,0,0.061170511,0.02522636
+2025,73393,Andrej Jakimovski,Colorado,False,main,1,1,0.74386996,0.52738389
+2025,72052,Mason Gillis,Duke,True,main,0,0,0.8556876,0.50268717
+2025,74127,Sion James,Duke,True,main,1,1,0.81123531,0.51000644
+2025,77128,Maliq Brown,Duke,True,main,0,0,0.73978489,0.47517976
+2025,73134,Alijah Martin,Florida,False,main,1,1,0.89675676,0.59320489
+2025,77216,Sam Alexis,Florida,False,main,0,0,0.69881367,0.3233282
+2025,78281,Rueben Chinyelu,Florida,False,main,1,0,0.62615844,0.3665406
+2025,75571,Bostyn Holt,Florida St.,True,main,0,0,0.43533538,0.17342954
+2025,78131,Jerry Deng,Florida St.,True,main,1,0,0.22937812,0.095578166
+2025,73239,Tyrin Lawrence,Georgia,False,main,1,1,0.81260244,0.43266253
+2025,73830,Dakota Leffew,Georgia,False,limited,1,1,0.83511477,0.37325058
+2025,77157,RJ Godfrey,Georgia,False,main,1,1,0.78307353,0.44515218
+2025,77232,Justin Abson,Georgia,False,main,0,0,0.76913475,0.42122997
+2025,78048,De'Shayne Montgomery,Georgia,False,limited,0,0,0.65049057,0.29921386
+2025,72491,Luke O'Brien,Georgia Tech,True,main,0,0,0.69782555,0.41136438
+2025,74331,Ryan Mutombo,Georgia Tech,True,under_250,0,0,0.11063976,0.040468142
+2025,74399,Javian McCollum,Georgia Tech,True,main,1,0,0.89734755,0.59795798
+2025,75129,Duncan Powell,Georgia Tech,True,main,1,0,0.6759011,0.21577354
+2025,76810,Milos Uzan,Houston,False,main,1,1,0.84307657,0.47089142
+2025,76818,Kylan Boswell,Illinois,False,main,1,1,0.93927314,0.63929381
+2025,77181,Tre White,Illinois,False,main,1,1,0.68742704,0.40580389
+2025,78089,Jake Davis,Illinois,False,main,0,0,0.56499052,0.28214952
+2025,78216,Carey Booth,Illinois,False,main,0,0,0.49180011,0.2352989
+2025,78423,Ben Humrichous,Illinois,False,main,1,1,0.6255746,0.34132976
+2025,70681,Oumar Ballo,Indiana,False,main,1,1,0.85995708,0.594427
+2025,74383,Luke Goode,Indiana,False,main,1,1,0.8028642,0.47140126
+2025,75512,Myles Rice,Indiana,False,main,1,1,0.89188819,0.64437143
+2025,75550,Langdon Hatton,Indiana,False,main,0,0,0.3444828,0.11896194
+2025,77679,Kanaan Carlyle,Indiana,False,main,0,0,0.64746994,0.30221915
+2025,73024,Drew Thelwell,Iowa,False,main,1,0,0.75440691,0.33818758
+2025,78212,Seydou Traore,Iowa,False,main,0,0,0.61707663,0.29523673
+2025,70611,Brandton Chatfield,Iowa St.,False,main,1,0,0.79200478,0.40622076
+2025,72805,Nate Heise,Iowa St.,False,main,1,1,0.84690085,0.5852529
+2025,73354,Dishon Jackson,Iowa St.,False,main,1,0,0.70084424,0.37315793
+2025,77391,Joshua Jefferson,Iowa St.,False,main,1,1,0.88595792,0.60758436
+2025,73400,Shakeel Moore,Kansas,False,main,0,0,0.88627458,0.49134563
+2025,74884,Zeke Mayo,Kansas,False,main,1,1,0.8536008,0.51636933
+2025,76119,David Coit,Kansas,False,main,1,1,0.83443662,0.37019262
+2025,76604,AJ Storr,Kansas,False,main,1,0,0.79912851,0.44043184
+2025,77083,Rylan Griffen,Kansas,False,main,1,0,0.79943289,0.50812838
+2025,72419,Coleman Hawkins,Kansas St.,False,main,1,1,0.91441452,0.63206955
+2025,76084,Achor Achor,Kansas St.,False,main,0,0,0.88292171,0.51199133
+2025,76484,Brendan Hausen,Kansas St.,False,main,1,1,0.72805655,0.427478
+2025,76485,Dug McDaniel,Kansas St.,False,main,1,1,0.90986209,0.50146157
+2025,77028,Ugonna Onyenso,Kansas St.,False,main,0,0,0.40688195,0.21813767
+2025,77187,CJ Jones,Kansas St.,False,main,1,0,0.68134804,0.32460072
+2025,77272,Max Jones,Kansas St.,False,main,1,0,0.81613305,0.55154269
+2025,78193,Baye Fall,Kansas St.,False,under_250,0,0,0.058685321,0.029160639
+2025,72542,Andrew Carr,Kentucky,False,main,1,1,0.81783971,0.53051142
+2025,72650,Jaxson Robinson,Kentucky,False,main,1,1,0.83691117,0.58929475
+2025,73256,Koby Brea,Kentucky,False,main,1,1,0.72751303,0.49363047
+2025,73274,Lamont Butler,Kentucky,False,limited,1,1,0.92119057,0.54111823
+2025,73458,Amari Williams,Kentucky,False,main,1,1,0.88044514,0.58862539
+2025,73770,Kerr Kriisa,Kentucky,False,main,0,0,0.74302337,0.28628319
+2025,75782,Ansley Almonor,Kentucky,False,unclassified,1,0,0.64627776,0.22806911
+2025,76600,Otega Oweh,Kentucky,False,main,1,1,0.89308689,0.53450293
+2025,78605,Brandon Garrison,Kentucky,False,main,1,0,0.71650325,0.39240542
+2025,73017,Jordan Sears,LSU,False,main,1,1,0.87643861,0.48304054
+2025,73216,Dji Bailey,LSU,False,main,1,1,0.77202143,0.47652868
+2025,74748,Cam Carter,LSU,False,main,1,1,0.92897741,0.46734011
+2025,71212,Noah Waterman,Louisville,True,main,1,0,0.76522182,0.39616178
+2025,72274,Frank Anselem-Ibe,Louisville,True,limited,0,0,0.61719089,0.31274326
+2025,72485,Terrence Edwards Jr.,Louisville,True,main,1,1,0.86651275,0.47757
+2025,73085,Kasean Pryor,Louisville,True,main,0,0,0.79309059,0.50038962
+2025,73103,J'Vonne Hadley,Louisville,True,main,1,1,0.81850955,0.55560613
+2025,74781,Aboubacar Traore,Louisville,True,main,0,0,0.91055554,0.53492276
+2025,74819,Reyne Smith,Louisville,True,main,1,1,0.86060863,0.50191237
+2025,75376,Chucky Hepburn,Louisville,True,main,1,1,0.93930461,0.67721535
+2025,76028,Spencer Legg,Louisville,True,under_250,0,0,0.049920932,0.017616918
+2025,76080,Koren Johnson,Louisville,True,main,0,0,0.88269821,0.47251405
+2025,77146,Cole Sherman,Louisville,True,unclassified,0,0,0.22826565,0.093775843
+2025,78447,James Scott,Louisville,True,main,1,1,0.56035641,0.31143094
+2025,73550,Selton Miguel,Maryland,False,main,1,0,0.8552608,0.61388282
+2025,76218,Ja'Kobi Gillespie,Maryland,False,main,1,1,0.9310495,0.46506547
+2025,76674,Tafara Gapare,Maryland,False,main,0,0,0.53453284,0.23798135
+2025,76934,Jayhlon Young,Maryland,False,limited,0,0,0.70707032,0.25588987
+2025,72605,Lynn Kidd,Miami FL,True,main,1,0,0.8503448,0.36534556
+2025,73163,A.J. Staton-McCray,Miami FL,True,main,1,0,0.82357549,0.45182123
+2025,74421,Jalen Blackmon,Miami FL,True,main,0,0,0.72233716,0.39810904
+2025,74700,Yussif Basa-Ama,Miami FL,True,under_250,0,0,0.30192584,0.15573011
+2025,75142,Brandon Johnson,Miami FL,True,main,1,0,0.7633007,0.50492367
+2025,78793,Kiree Huie,Miami FL,True,main,0,0,0.41463704,0.15300195
+2025,73121,Rubin Jones,Michigan,False,main,1,0,0.88683051,0.54156473
+2025,73691,Vladislav Goldin,Michigan,False,main,1,1,0.77086109,0.53407222
+2025,76149,Tre Donaldson,Michigan,False,main,1,1,0.89948301,0.49866831
+2025,76252,Roddy Gayle Jr.,Michigan,False,main,1,1,0.89716437,0.59783591
+2025,76635,Danny Wolf,Michigan,False,main,1,1,0.7539897,0.47668079
+2025,77616,Charlie May,Michigan,False,unclassified,0,0,0.029850518,0.013819319
+2025,78235,Sam Walters,Michigan,False,main,0,0,0.62267283,0.26860781
+2025,73746,Szymon Zapala,Michigan St.,False,main,0,0,0.61701506,0.38085698
+2025,74764,Frankie Fidler,Michigan St.,False,main,1,0,0.84165487,0.46386982
+2025,72824,Femi Odukale,Minnesota,False,main,1,1,0.73413795,0.44246962
+2025,72897,Lu'cye Patterson,Minnesota,False,main,1,0,0.89276669,0.64080352
+2025,75428,Trey Edmonds,Minnesota,False,main,0,0,0.26809936,0.11522219
+2025,76448,Frank Mitchell,Minnesota,False,main,0,0,0.64163643,0.30698722
+2025,76856,Brennan Rigsby,Minnesota,False,main,1,0,0.75713388,0.36224631
+2025,73303,Ja'Von Benson,Mississippi,False,limited,0,0,0.55207171,0.23025924
+2025,73531,Dre Davis,Mississippi,False,main,1,1,0.87132983,0.57663956
+2025,73808,Mikeal Brown-Jones,Mississippi,False,main,0,0,0.7873929,0.41181189
+2025,74341,Sean Pedulla,Mississippi,False,main,1,1,0.92172325,0.66158775
+2025,74980,Davon Barnes,Mississippi,False,main,1,0,0.75427331,0.3988311
+2025,76509,Malik Dia,Mississippi,False,main,1,1,0.78229013,0.34277995
+2025,75084,RJ Melendez,Mississippi St.,False,main,1,0,0.89461186,0.41607472
+2025,75739,Claudell Harris Jr.,Mississippi St.,False,main,1,1,0.82145326,0.47907671
+2025,76747,Jeremy Foumena,Mississippi St.,False,limited,0,0,0.36658447,0.14838871
+2025,76836,Riley Kugel,Mississippi St.,False,main,1,1,0.85244612,0.51351223
+2025,77468,Kanye Clary,Mississippi St.,False,main,0,0,0.89176034,0.59528566
+2025,78090,Michael Nwoko,Mississippi St.,False,limited,1,0,0.34282052,0.1141729
+2025,72931,Jacob Crews,Missouri,False,main,0,0,0.6136365,0.35787667
+2025,73005,Marques Warrick,Missouri,False,main,0,0,0.82491824,0.4546456
+2025,73224,Josh Gray,Missouri,False,limited,1,1,0.46356401,0.16697618
+2025,73558,Tony Perkins,Missouri,False,main,1,0,0.91125275,0.602794
+2025,76380,Mark Mitchell,Missouri,False,main,1,1,0.82945223,0.53804416
+2025,74530,Dontrez Styles,N.C. State,True,main,1,0,0.64936974,0.37871652
+2025,75639,Brandon Huntley-Hatfield,N.C. State,True,main,1,0,0.64942698,0.40472944
+2025,77837,Marcus Hill,N.C. State,True,main,1,1,0.73092501,0.34758209
+2025,72704,Rollie Worster,Nebraska,False,main,1,1,0.85674508,0.51278554
+2025,72754,Braxton Meah,Nebraska,False,main,0,0,0.40470078,0.20220841
+2025,75339,Andrew Morgan,Nebraska,False,main,1,0,0.47381273,0.22359326
+2025,77279,Connor Essegian,Nebraska,False,limited,1,1,0.69658698,0.372299
+2025,78397,Gavin Griffiths,Nebraska,False,main,0,0,0.56920783,0.27233418
+2025,79168,Berke Buyuktuncel,Nebraska,False,limited,1,0,0.45068179,0.17726318
+2025,71830,Tyzhaun Claude,North Carolina,True,main,0,0,0.72079655,0.40210878
+2025,76160,Ven-Allen Lubin,North Carolina,True,main,1,1,0.56011013,0.3171992
+2025,77016,Cade Tyson,North Carolina,True,main,0,0,0.82134105,0.41111475
+2025,65938,Keenan Fitzmorris,Northwestern,False,main,0,0,0.53608808,0.28346216
+2025,72589,Jalen Leach,Northwestern,False,main,1,1,0.82135658,0.46683629
+2025,74604,Nikita Konstantynovskyi,Notre Dame,True,main,0,0,0.49038699,0.23103376
+2025,75141,Burke Chebuhar,Notre Dame,True,main,0,0,0.32960009,0.16581591
+2025,75659,Matt Allocco,Notre Dame,True,main,1,1,0.80632337,0.39601281
+2025,73431,Micah Parrish,Ohio St.,False,limited,1,1,0.91121389,0.55282782
+2025,74192,Meechie Johnson,Ohio St.,False,main,0,0,0.92977004,0.67174031
+2025,79253,Aaron Bradshaw,Ohio St.,False,limited,0,0,0.51367729,0.26230323
+2025,79355,Sean Stewart,Ohio St.,False,limited,1,1,0.6760688,0.38670895
+2025,71735,Brycen Goodine,Oklahoma,False,main,1,1,0.67465527,0.33134613
+2025,72862,Kobe Elvis,Oklahoma,False,main,1,1,0.77324395,0.41094375
+2025,73566,Duke Miles,Oklahoma,False,main,1,0,0.89634916,0.55861382
+2025,75523,Glenn Taylor Jr.,Oklahoma,False,main,1,1,0.85597755,0.47454913
+2025,76128,Mohamed Wague,Oklahoma,False,limited,0,0,0.86373427,0.50195119
+2025,71117,Brandon Newman,Oklahoma St.,False,main,1,1,0.80913792,0.41788862
+2025,72617,Abou Ousmane,Oklahoma St.,False,main,1,1,0.80124612,0.35672575
+2025,72665,Pat Suemnick,Oklahoma St.,False,main,0,0,0.53505131,0.20866903
+2025,73528,Davonte Davis,Oklahoma St.,False,main,0,0,0.73536396,0.40342756
+2025,74480,Marchelus Avery,Oklahoma St.,False,main,1,0,0.87433423,0.43582999
+2025,75576,Khalil Brantley,Oklahoma St.,False,main,1,0,0.87715861,0.61004694
+2025,76157,Arturo Dean,Oklahoma St.,False,main,1,1,0.89845235,0.52763161
+2025,77243,Robert Jennings,Oklahoma St.,False,limited,1,0,0.53942877,0.25935022
+2025,72601,Ra'Heim Moss,Oregon,False,main,0,0,0.82523063,0.59232799
+2025,73140,TJ Bamba,Oregon,False,main,1,1,0.87894449,0.5419943
+2025,73556,Supreme Cook,Oregon,False,main,0,0,0.63093662,0.26595859
+2025,73716,Brandon Angel,Oregon,False,main,1,0,0.72457784,0.45552673
+2025,78313,Drew Carter,Oregon,False,unclassified,0,0,0.43042892,0.19251398
+2025,76700,Yanic Konan Niederhauser,Penn St.,False,main,1,1,0.29358374,0.12513014
+2025,77967,Eli Rice,Penn St.,False,limited,0,0,0.41475416,0.20771601
+2025,78000,Kachi Nzeh,Penn St.,False,limited,0,0,0.28809656,0.10377264
+2025,78175,Freddie Dilione V,Penn St.,False,under_250,1,0,0.50514995,0.21940975
+2025,71297,Damian Dunn,Pittsburgh,True,main,0,0,0.8445321,0.44314954
+2025,76838,Cameron Corhen,Pittsburgh,True,main,1,0,0.4907088,0.20056315
+2025,72732,Tyson Acuff,Rutgers,False,main,1,0,0.77940419,0.45123488
+2025,74754,Zach Martini,Rutgers,False,main,1,1,0.56300075,0.27650881
+2025,76012,Jordan Derkack,Rutgers,False,main,1,0,0.82319775,0.50292829
+2025,78608,PJ Hayes,Rutgers,False,main,0,0,0.56591554,0.27794035
+2025,73105,Matt Cross,SMU,True,main,1,1,0.89945926,0.45770789
+2025,73764,Tibet Gorener,SMU,True,main,0,0,0.47539109,0.17827238
+2025,74782,AJ George,SMU,True,main,0,0,0.541401,0.31574847
+2025,75534,Boopie Miller,SMU,True,unclassified,1,1,0.9030436,0.4093161
+2025,75684,Jerrell Colbert,SMU,True,limited,0,0,0.57834105,0.28737672
+2025,75689,Kario Oquendo,SMU,True,main,1,0,0.80414645,0.42816022
+2025,77014,Yohan Traore,SMU,True,main,1,0,0.37119832,0.14892743
+2025,73768,Nick Pringle,South Carolina,False,main,1,0,0.51971806,0.28664927
+2025,74512,Jamarii Thomas,South Carolina,False,main,1,0,0.91060055,0.61860233
+2025,78944,Jordan Butler,South Carolina,False,limited,0,0,0.21678857,0.08526777
+2025,75267,Jaylen Blakes,Stanford,True,limited,1,1,0.84890174,0.526076
+2025,77105,Chisom Okpara,Stanford,True,main,1,0,0.67990865,0.33731934
+2025,77184,Oziyah Sellers,Stanford,True,main,1,1,0.6928178,0.28044379
+2025,79165,Derin Saran,Stanford,True,main,0,0,0.86312847,0.49173803
+2025,72769,Eddie Lampkin,Syracuse,True,main,1,0,0.69062747,0.46860296
+2025,73356,Jyare Davis,Syracuse,True,main,1,0,0.84674333,0.56115891
+2025,75546,Jaquan Carlos,Syracuse,True,main,1,0,0.88866084,0.5494418
+2025,75693,Lucas Taylor,Syracuse,True,main,1,1,0.63199375,0.28331188
+2025,71806,Brendan Wenzel,TCU,False,main,1,0,0.72254207,0.4741688
+2025,74298,Frankie Collins,TCU,False,main,0,0,0.93861218,0.53896933
+2025,74511,Trazarien White,TCU,False,main,1,1,0.73974817,0.34610884
+2025,75585,Noah Reynolds,TCU,False,main,1,0,0.86406107,0.44382971
+2025,78598,Vasean Allette,TCU,False,main,1,0,0.69748833,0.3973702
+2025,72705,Darlinstone Dubar,Tennessee,False,main,0,0,0.83428679,0.52449842
+2025,72930,Chaz Lanier,Tennessee,False,main,1,1,0.7236596,0.3677528
+2025,74703,Igor Milicic Jr.,Tennessee,False,main,1,1,0.75115025,0.44840429
+2025,76612,Felix Okpara,Tennessee,False,main,1,1,0.72446414,0.37616663
+2025,72706,Julian Larry,Texas,False,main,1,1,0.86732607,0.58849609
+2025,72760,Tramon Mark,Texas,False,main,1,0,0.80567402,0.53295363
+2025,73616,Jayson Kent,Texas,False,main,0,0,0.76026471,0.51585306
+2025,75009,Arthur Kaluma,Texas,False,main,1,1,0.88708895,0.58706883
+2025,76697,Jordan Pope,Texas,False,main,1,0,0.85202151,0.53816565
+2025,73795,C.J. Wilcher,Texas A&M,False,main,0,0,0.85859504,0.5041236
+2025,74622,Zhuric Phelps,Texas A&M,False,main,1,1,0.90269316,0.65217781
+2025,76236,Pharrel Payne,Texas A&M,False,main,1,1,0.65047976,0.35269546
+2025,74386,Elijah Hawkins,Texas Tech,False,main,1,1,0.90848113,0.60096057
+2025,76924,Federiko Federiko,Texas Tech,False,main,1,1,0.67727914,0.43641966
+2025,77623,Corbin Green,Texas Tech,False,under_250,0,0,0.49286332,0.2402889
+2025,78506,JT Toppin,Texas Tech,False,main,1,1,0.85283517,0.58950413
+2025,78947,Kevin Overton,Texas Tech,False,main,1,1,0.73570132,0.4343013
+2025,72772,Jordan Ivy-Curry,UCF,False,main,1,1,0.85893536,0.39387388
+2025,74791,Benny Williams,UCF,False,limited,0,0,0.66119781,0.30610201
+2025,75221,"Dallan ""Deebo"" Coleman",UCF,False,main,1,1,0.83469761,0.40235604
+2025,76060,Keyshawn Hall,UCF,False,main,1,0,0.78517059,0.44732418
+2025,76251,Rokas Jocius,UCF,False,main,0,0,0.3717039,0.18562449
+2025,78094,JJ Taylor,UCF,False,unclassified,0,0,0.0081805583,0.0029357365
+2025,73787,Dominick Harris,UCLA,False,main,0,0,0.60884066,0.29902234
+2025,75410,Kobe Johnson,UCLA,False,main,1,1,0.8617864,0.42771089
+2025,75881,William Kyle III,UCLA,False,main,0,0,0.6521591,0.4099986
+2025,76976,Skyy Clark,UCLA,False,main,1,1,0.78067266,0.29275344
+2025,77100,Tyler Bilodeau,UCLA,False,main,1,1,0.65787362,0.40999347
+2025,78601,Eric Dailey Jr.,UCLA,False,main,1,1,0.78140182,0.4483145
+2025,70767,Josh Cohen,USC,False,main,0,0,0.82799184,0.52054092
+2025,71003,Rashaun Agee,USC,False,main,1,1,0.69449289,0.41857529
+2025,72888,Bryce Pope,USC,False,main,0,0,0.79560518,0.43848999
+2025,73404,Chibuzo Agbo,USC,False,main,1,1,0.83276018,0.56504252
+2025,73576,Terrance Williams II,USC,False,main,0,0,0.77562322,0.45234835
+2025,74701,Matt Knowling,USC,False,main,0,0,0.75256484,0.42773697
+2025,75037,Clark Slajchert,USC,False,main,0,0,0.78814105,0.38708286
+2025,75167,Saint Thomas,USC,False,main,1,0,0.87660181,0.63332733
+2025,77328,Desmond Claude,USC,False,main,1,1,0.88079434,0.63635635
+2025,77913,Kevin Patton Jr.,USC,False,main,0,0,0.71986364,0.32049316
+2025,72345,Mason Madsen,Utah,False,main,0,0,0.63768385,0.3833453
+2025,73697,Caleb Lohner,Utah,False,limited,0,0,0.6203917,0.31949883
+2025,75895,Ezra Ausar,Utah,False,main,1,1,0.69182643,0.29732914
+2025,76015,Mike Sharavjamts,Utah,False,main,1,1,0.80116572,0.46610717
+2025,76510,Zach Keller,Utah,False,limited,0,0,0.42777451,0.17717638
+2025,78686,Miro Little,Utah,False,limited,1,0,0.56815846,0.29378775
+2025,78899,Keanu Dawes,Utah,False,main,1,0,0.39725444,0.19006408
+2025,72616,Grant Huffman,Vanderbilt,False,main,1,1,0.89841347,0.59430081
+2025,73402,A.J. Hoggard,Vanderbilt,False,main,1,1,0.9490669,0.68425372
+2025,73632,Hollman Smith,Vanderbilt,False,under_250,0,0,0.052469746,0.017567609
+2025,74615,Chris Manon,Vanderbilt,False,main,1,0,0.95043822,0.66355647
+2025,75100,Devin McGlockton,Vanderbilt,False,main,1,1,0.77891333,0.48968629
+2025,76582,MJ Collins,Vanderbilt,False,main,1,0,0.63436732,0.37170021
+2025,76761,Tyler Nickel,Vanderbilt,False,main,1,0,0.73302692,0.31196535
+2025,77709,Jaylen Carey,Vanderbilt,False,main,1,0,0.68429238,0.39380444
+2025,78641,Jason Edwards,Vanderbilt,False,main,1,1,0.83875537,0.48559616
+2025,77501,Elijah Saunders,Virginia,True,limited,1,0,0.73006164,0.41644687
+2025,79256,Dai Dai Ames,Virginia,True,main,1,1,0.62970328,0.34546112
+2025,79356,TJ Power,Virginia,True,limited,0,0,0.37043308,0.21130503
+2025,73434,Connor Serven,Virginia Tech,True,main,0,0,0.20693709,0.081392965
+2025,74820,Ben Burnham,Virginia Tech,True,main,1,0,0.81351285,0.35492563
+2025,77026,Tobi Lawal,Virginia Tech,True,unclassified,1,0,0.74177987,0.24382893
+2025,77733,Rodney Brown Jr.,Virginia Tech,True,limited,0,0,0.45601669,0.17585393
+2025,77711,Omaha Biliew,Wake Forest,True,under_250,0,0,0.40704212,0.19570046
+2025,78028,Ty-Laur Johnson,Wake Forest,True,main,1,0,0.76459622,0.35957907
+2025,78359,Tre'Von Spillers,Wake Forest,True,main,1,1,0.74026547,0.46538921
+2025,78843,Davin Cosby Jr.,Wake Forest,True,limited,0,0,0.55679501,0.29758556
+2025,79150,Churchill Abass,Wake Forest,True,main,0,0,0.22648798,0.088684657
+2025,72240,DJ Davis,Washington,False,main,1,0,0.93672259,0.6196423
+2025,72455,Luis Kortright,Washington,False,main,0,0,0.76868294,0.30622902
+2025,72493,Tyree Ihenacho,Washington,False,main,1,0,0.72959378,0.3200982
+2025,74950,Great Osobor,Washington,False,main,1,1,0.89379919,0.59317146
+2025,76207,KC Ibekwe,Washington,False,main,0,0,0.50881369,0.26073844
+2025,77196,Mekhi Mason,Washington,False,main,1,0,0.65045014,0.30613869
+2025,78725,Tyler Harris,Washington,False,main,1,0,0.3453296,0.12069472
+2025,71423,Joseph Yesufu,West Virginia,False,limited,1,0,0.51801337,0.23153229
+2025,72731,Toby Okani,West Virginia,False,main,1,0,0.74965892,0.36211232
+2025,72894,Eduardo Andre,West Virginia,False,limited,1,0,0.34524914,0.13518731
+2025,74489,Javon Small,West Virginia,False,main,1,1,0.89257321,0.64486634
+2025,75260,Tucker DeVries,West Virginia,False,main,0,0,0.93377981,0.67463729
+2025,78520,Amani Hansberry,West Virginia,False,under_250,1,1,0.58678518,0.34788684
+2025,71519,John Tonje,Wisconsin,False,under_250,1,1,0.22917856,0.09378883
+2025,76705,Xavier Amos,Wisconsin,False,main,0,0,0.45934382,0.22559936
+2026,77159,Noah Williamson,Alabama,False,main,0,0,0.74890388,0.43828342
+2026,78718,Taylor Bol Bowen,Alabama,False,main,1,0,0.67263576,0.26116356
+2026,128061,Jalil Bethea,Alabama,False,main,0,0,0.23831624,0.071187435
+2026,128203,Keitenn Bristow,Alabama,False,main,0,0,0.55820938,0.2332826
+2026,75846,Evan Nelson,Arizona,False,main,0,0,0.64503596,0.19684503
+2026,76420,Allen Mukeba,Arizona St.,False,unclassified,1,1,0.7940655,0.28774505
+2026,77430,Maurice Odum,Arizona St.,False,unclassified,1,1,0.86001347,0.33842896
+2026,78385,Bryce Ford,Arizona St.,False,main,1,0,0.28340854,0.11150058
+2026,79068,Santiago Trouet,Arizona St.,False,main,1,0,0.52539889,0.22651949
+2026,79160,Marcus Adams Jr.,Arizona St.,False,main,0,0,0.6586186,0.44583615
+2026,73768,Nick Pringle,Arkansas,False,main,1,1,0.76717387,0.47874943
+2026,76875,Malique Ewin,Arkansas,False,main,1,1,0.78589387,0.53844691
+2026,74747,KeShawn Murphy,Auburn,False,main,1,0,0.85237102,0.54720925
+2026,76060,Keyshawn Hall,Auburn,False,main,1,1,0.79781514,0.57029115
+2026,78947,Kevin Overton,Auburn,False,main,1,1,0.76241614,0.51645546
+2026,77962,Tyler Mrus,BYU,False,main,0,0,0.43460233,0.14905781
+2026,77996,Kennard Davis Jr.,BYU,False,main,1,1,0.73706567,0.25805531
+2026,128221,Robert Wright III,BYU,False,main,1,1,0.88182091,0.55214392
+2026,76347,Dan Skillings Jr.,Baylor,False,main,1,1,0.90430645,0.65719152
+2026,76562,Caden Powell,Baylor,False,main,1,1,0.6198385,0.3505468
+2026,76688,Michael Rataj,Baylor,False,main,1,0,0.77974254,0.53702092
+2026,76927,JJ White,Baylor,False,main,0,0,0.81577968,0.53527757
+2026,78279,Cameron Carr,Baylor,False,under_250,1,1,0.53678419,0.33686337
+2026,79095,Will Kuykendall,Baylor,False,unclassified,0,0,0.00051737497,0.00020730847
+2026,126954,Obi Agbim,Baylor,False,main,1,1,0.85612854,0.42874403
+2026,127874,Isaac Williams,Baylor,False,main,1,0,0.527321,0.21143254
+2026,76495,Aidan Shaw,Boston College,True,limited,1,0,0.53693534,0.36159446
+2026,77736,Boden Kapke,Boston College,True,main,1,0,0.33554627,0.14319978
+2026,78800,Chase Forte,Boston College,True,limited,1,0,0.87811284,0.55322097
+2026,127160,Jason Asemota,Boston College,True,under_250,0,0,0.44891809,0.23234037
+2026,73443,Nolan Dorsey,California,True,main,0,0,0.70005021,0.31222324
+2026,74841,Milos Ilic,California,True,main,1,0,0.74114301,0.40980272
+2026,75022,John Camden,California,True,main,1,1,0.58846201,0.29856544
+2026,77130,Chris Bell,California,True,main,1,0,0.65483496,0.2449469
+2026,78817,Dhiaukuei Manyiel Dut,California,True,under_250,0,0,0.013761829,0.0040786671
+2026,79256,Dai Dai Ames,California,True,main,1,0,0.59528564,0.32013586
+2026,126652,Mantas Kocanas,California,True,unclassified,0,0,0.10335811,0.053286666
+2026,126817,Justin Pippen,California,True,limited,1,0,0.6185694,0.28727478
+2026,127544,Sammie Yeanay,California,True,unclassified,0,0,0.0091602432,0.0040263129
+2026,73474,Jalen Celestine,Cincinnati,False,main,1,1,0.65391421,0.47885151
+2026,73770,Kerr Kriisa,Cincinnati,False,limited,0,0,0.85487905,0.50641156
+2026,76839,Baba Miller,Cincinnati,False,main,1,1,0.78902962,0.55114531
+2026,76978,Sencire Harris,Cincinnati,False,main,1,1,0.88126787,0.62256033
+2026,77392,Grant Darbyshire,Cincinnati,False,unclassified,0,0,0.0074946291,0.0030030445
+2026,128312,Moustapha Thiam,Cincinnati,False,main,1,1,0.56329426,0.39747559
+2026,75126,Nick Davidson,Clemson,True,main,1,0,0.84716722,0.34838128
+2026,76129,Jestin Porter,Clemson,True,main,1,1,0.805853,0.56376653
+2026,76363,Efrem Johnson,Clemson,True,main,1,1,0.66864271,0.3699081
+2026,77157,RJ Godfrey,Clemson,True,main,1,1,0.73419779,0.42457477
+2026,77806,Jake Wahlin,Clemson,True,main,1,1,0.66478431,0.45546998
+2026,79159,Carter Welling,Clemson,True,main,1,0,0.7712109,0.41287674
+2026,76101,Barrington Hargress,Colorado,False,main,1,0,0.91339926,0.47811875
+2026,76520,Jack Scott,Duke,True,limited,0,0,0.1931787,0.057043275
+2026,76519,Xaivian Lee,Florida,False,main,1,1,0.93538429,0.61297792
+2026,78980,Alex Kovatchev,Florida,False,under_250,0,0,0.23145053,0.092406388
+2026,127052,Boogie Fland,Florida,False,main,1,1,0.89073146,0.65307434
+2026,74901,Robert McCray V,Florida St.,True,main,1,1,0.91433274,0.37142244
+2026,76426,Kobe MaGee,Florida St.,True,main,1,0,0.68447522,0.3871018
+2026,76910,Lajae Jones,Florida St.,True,main,1,1,0.75066969,0.5243505
+2026,77164,Chauncey Wiggins,Florida St.,True,main,1,0,0.69304057,0.34734249
+2026,77637,Shahid Muhammad,Florida St.,True,limited,0,0,0.35842382,0.14231223
+2026,126649,Martin Somerville,Florida St.,True,main,1,1,0.55556858,0.19114274
+2026,77515,Justin Bailey,Georgia,False,main,0,0,0.74040543,0.41873287
+2026,78140,Jordan Ross,Georgia,False,main,1,1,0.86577872,0.52864273
+2026,79236,Marcus Millender,Georgia,False,main,1,1,0.82119382,0.47237503
+2026,127334,Jeremiah Wilkinson,Georgia,False,main,1,0,0.68049114,0.46130674
+2026,128236,Kanon Catchings,Georgia,False,main,1,1,0.75471144,0.49769972
+2026,76342,Chas Kelley III,Georgia Tech,True,main,1,0,0.5283015,0.2078632
+2026,76436,Lamar Washington,Georgia Tech,True,main,1,0,0.80761053,0.28520324
+2026,77327,Kam Craft,Georgia Tech,True,main,1,0,0.54104276,0.2972094
+2026,128229,Peyton Marshall,Georgia Tech,True,under_250,0,0,0.17372667,0.08901664
+2026,78703,Kalifa Sakho,Houston,False,main,0,0,0.37898138,0.16340447
+2026,78304,Zvonimir Ivisic,Illinois,False,main,1,1,0.83897049,0.57643102
+2026,79156,Andrej Stojakovic,Illinois,False,main,1,1,0.76805451,0.52066618
+2026,75260,Tucker DeVries,Indiana,False,limited,1,1,0.86729931,0.61127918
+2026,75261,Conor Enright,Indiana,False,main,1,1,0.71812381,0.36745298
+2026,76739,Reed Bailey,Indiana,False,main,1,1,0.79632493,0.48833418
+2026,76860,Lamar Wilkerson,Indiana,False,main,1,1,0.81551392,0.52744999
+2026,77216,Sam Alexis,Indiana,False,limited,1,0,0.7524448,0.35336843
+2026,78339,Tayton Conerway,Indiana,False,main,1,1,0.96042779,0.7069779
+2026,78464,Nick Dorn,Indiana,False,under_250,1,0,0.50370122,0.27684899
+2026,78552,Jasai Miles,Indiana,False,main,0,0,0.57814275,0.19973067
+2026,76484,Brendan Hausen,Iowa,False,main,0,0,0.8277664,0.58066412
+2026,78063,Alvaro Folgueiras,Iowa,False,main,1,1,0.90661883,0.66000228
+2026,79002,Kael Combs,Iowa,False,limited,1,0,0.50636333,0.22560781
+2026,79003,Cam Manyawu,Iowa,False,main,1,1,0.75844001,0.49804257
+2026,126572,Tavion Banks,Iowa,False,main,1,1,0.68140272,0.45853268
+2026,126574,Isaia Howard,Iowa,False,limited,1,1,0.67067203,0.42935222
+2026,128048,Bennett Stirtz,Iowa,False,main,1,1,0.95075908,0.69107349
+2026,76095,Eric Mulder,Iowa St.,False,main,0,0,0.47165962,0.15408801
+2026,77881,Blake Buchanan,Iowa St.,False,main,1,1,0.57929198,0.26375409
+2026,127308,Dominick Nelson,Iowa St.,False,main,0,0,0.73671117,0.36049902
+2026,76885,Jayden Dawson,Kansas,False,main,0,0,0.8088493,0.54773073
+2026,77181,Tre White,Kansas,False,main,1,0,0.85833254,0.57296681
+2026,79381,Melvin Council Jr.,Kansas,False,main,1,1,0.90727492,0.65329069
+2026,74520,Khamari McGriff,Kansas St.,False,main,1,0,0.73432125,0.48861174
+2026,75301,Nate Johnson,Kansas St.,False,main,1,1,0.8683295,0.37396442
+2026,76719,PJ Haggerty,Kansas St.,False,main,1,0,0.93939187,0.68281107
+2026,78942,Abdi Bashir Jr.,Kansas St.,False,main,0,0,0.63037317,0.29317322
+2026,127648,Marcus Johnson,Kansas St.,False,main,0,0,0.60069366,0.33214358
+2026,75954,Denzel Aberdeen,Kentucky,False,main,1,1,0.80036782,0.58936496
+2026,77765,Jaland Lowe,Kentucky,False,main,0,0,0.92274073,0.5047202
+2026,78233,Mouhamed Dioubate,Kentucky,False,main,1,1,0.89916252,0.67832854
+2026,127121,Kam Williams,Kentucky,False,main,0,0,0.57929349,0.33304019
+2026,127470,Jayden Quaintance,Kentucky,False,main,0,0,0.82909598,0.59768887
+2026,73329,PJ Carter,LSU,False,main,0,0,0.58957007,0.38627711
+2026,75466,Pablo Tamba,LSU,False,main,1,1,0.60046861,0.26779188
+2026,75920,Max Mackinnon,LSU,False,main,1,1,0.63422777,0.38744928
+2026,76482,Rashad King,LSU,False,main,1,0,0.82916773,0.49006503
+2026,76859,Marquel Sutton,LSU,False,main,1,1,0.72126194,0.30277758
+2026,78090,Michael Nwoko,LSU,False,main,1,0,0.6813006,0.40128328
+2026,78971,Dedan Thomas Jr.,LSU,False,limited,1,1,0.78314169,0.5241988
+2026,75878,Ryan Conwell,Louisville,True,main,1,1,0.90332155,0.69325593
+2026,77300,Isaac McKneely,Louisville,True,main,1,1,0.81132436,0.55508742
+2026,127254,Adrian Wooley,Louisville,True,main,1,1,0.83889206,0.57139444
+2026,75512,Myles Rice,Maryland,False,main,0,0,0.87270785,0.55304595
+2026,76119,David Coit,Maryland,False,main,1,0,0.88956517,0.53856505
+2026,76236,Pharrel Payne,Maryland,False,main,0,0,0.83866874,0.59587094
+2026,77227,Solomon Washington,Maryland,False,main,1,0,0.85724254,0.59177848
+2026,77483,Collin Metcalf,Maryland,False,main,0,0,0.48113844,0.20844311
+2026,77501,Elijah Saunders,Maryland,False,main,1,0,0.64120475,0.29098378
+2026,78071,Isaiah Watts,Maryland,False,main,1,1,0.73120876,0.24566629
+2026,76149,Tre Donaldson,Miami FL,True,main,1,1,0.91507482,0.70550357
+2026,76673,Ernest Udeh Jr.,Miami FL,True,main,1,1,0.85876203,0.60826211
+2026,77045,Malik Reneau,Miami FL,True,main,1,1,0.91682717,0.70704777
+2026,78503,Tru Washington,Miami FL,True,main,1,1,0.88414903,0.69403988
+2026,128232,Marcus Allen,Miami FL,True,limited,0,0,0.45314816,0.16646896
+2026,78229,Aday Mara,Michigan,False,limited,1,1,0.86970109,0.51922073
+2026,78589,Elliot Cadeau,Michigan,False,main,1,1,0.91869787,0.68744038
+2026,78699,Yaxel Lendeborg,Michigan,False,main,1,1,0.9403845,0.71366317
+2026,127577,Morez Johnson Jr.,Michigan,False,main,1,1,0.70134811,0.47384039
+2026,73210,Trey Fort,Michigan St.,False,main,0,0,0.69639568,0.45694321
+2026,127630,Divine Ugochukwu,Michigan St.,False,main,0,0,0.25971414,0.078857343
+2026,74410,Robert Vaihola,Minnesota,False,main,0,0,0.69910131,0.30426515
+2026,76708,Langston Reynolds,Minnesota,False,main,1,0,0.78632282,0.52543911
+2026,77016,Cade Tyson,Minnesota,False,limited,1,0,0.55968096,0.29902588
+2026,78458,Jaylen Crocker-Johnson,Minnesota,False,main,1,0,0.7311532,0.54120447
+2026,79309,Bobby Durkin,Minnesota,False,main,1,0,0.7795261,0.35186998
+2026,127102,Nehemiah Turner,Minnesota,False,limited,0,0,0.3523096,0.11321715
+2026,128126,Chansey Willis Jr.,Minnesota,False,main,0,0,0.80154232,0.43499319
+2026,74886,Kezza Giffa,Mississippi,False,main,0,0,0.78419632,0.53683387
+2026,76080,Koren Johnson,Mississippi,False,unclassified,0,0,0.66885877,0.31694745
+2026,76604,AJ Storr,Mississippi,False,main,1,0,0.72072228,0.28918898
+2026,77735,Augusto Cassia,Mississippi,False,under_250,0,0,0.52577513,0.27143386
+2026,78447,James Scott,Mississippi,False,main,1,1,0.75899643,0.55310909
+2026,78780,Corey Chest,Mississippi,False,main,0,0,0.6583306,0.29991382
+2026,127603,Travis Perry,Mississippi,False,limited,1,1,0.3619781,0.16747049
+2026,72656,Quincy Ballard,Mississippi St.,False,main,1,1,0.62592168,0.4318116
+2026,76084,Achor Achor,Mississippi St.,False,under_250,1,0,0.49933143,0.17788906
+2026,76457,Brandon Walker,Mississippi St.,False,main,0,0,0.76086629,0.47493055
+2026,76977,Jayden Epps,Mississippi St.,False,main,1,0,0.78801952,0.41702384
+2026,126545,Amier Ali,Mississippi St.,False,main,0,0,0.26782944,0.10937449
+2026,127268,Ja'Borri McGhee,Mississippi St.,False,main,1,1,0.67777112,0.45788399
+2026,76000,Luke Northweather,Missouri,False,limited,0,0,0.44438289,0.26802512
+2026,76153,Jevon Porter,Missouri,False,main,0,0,0.76923417,0.34307936
+2026,77491,Shawn Phillips Jr.,Missouri,False,main,1,1,0.41618826,0.14218143
+2026,78470,Sebastian Mack,Missouri,False,main,0,0,0.86469784,0.58574038
+2026,73247,Alyn Breed,N.C. State,True,unclassified,0,0,0.72741066,0.42172227
+2026,75050,Scottie Ebube,N.C. State,True,limited,0,0,0.40223951,0.15970926
+2026,75953,Darrion Williams,N.C. State,True,main,1,0,0.95661559,0.71937569
+2026,76160,Ven-Allen Lubin,N.C. State,True,main,1,0,0.71753771,0.51510683
+2026,76308,Quadir Copeland,N.C. State,True,main,1,1,0.80252032,0.43335406
+2026,77223,Tre Holloman,N.C. State,True,main,1,0,0.93355071,0.69102045
+2026,77292,Terrance Arceneaux,N.C. State,True,main,0,0,0.91822791,0.7109693
+2026,78131,Jerry Deng,N.C. State,True,main,0,0,0.61775628,0.36046846
+2026,73424,Jared Garcia,Nebraska,False,limited,0,0,0.63571783,0.20330991
+2026,75877,Kendall Blue,Nebraska,False,main,0,0,0.69590249,0.47124622
+2026,76314,Ugnius Jarusevicius,Nebraska,False,main,0,0,0.53220676,0.28793033
+2026,77511,Jamarques Lawrence,Nebraska,False,main,1,1,0.65365649,0.21178427
+2026,78950,Pryce Sandfort,Nebraska,False,main,1,1,0.6182015,0.41548111
+2026,76607,Henri Veesaar,North Carolina,True,main,1,1,0.78866923,0.60857879
+2026,78232,Jarin Stevenson,North Carolina,True,main,1,1,0.72603522,0.53447955
+2026,78781,Jaydon Young,North Carolina,True,main,0,0,0.56525223,0.22800114
+2026,79180,Kyan Evans,North Carolina,True,main,1,1,0.81202654,0.60440317
+2026,127570,Jonathan Powell,North Carolina,True,main,1,0,0.67630168,0.3828208
+2026,128285,Ivan Matlekovic,North Carolina,True,unclassified,0,0,0.01165836,0.0052433263
+2026,78838,Jayden Reid,Northwestern,False,main,1,0,0.84325518,0.30387835
+2026,79189,Arrinten Page,Northwestern,False,limited,1,0,0.73071097,0.40783452
+2026,127508,Max Green,Northwestern,False,main,0,0,0.51012741,0.19198533
+2026,73350,Carson Towt,Notre Dame,True,main,1,0,0.75139459,0.41905002
+2026,72891,Brandon Noel,Ohio St.,False,main,0,0,0.71472469,0.34395486
+2026,73516,Puff Johnson,Ohio St.,False,limited,0,0,0.67192325,0.4421822
+2026,76887,Christoph Tilly,Ohio St.,False,main,1,1,0.88012778,0.59609521
+2026,77756,Gabe Cupps,Ohio St.,False,unclassified,0,0,0.42256735,0.19803553
+2026,72421,Nijel Pack,Oklahoma,False,limited,1,1,0.72122731,0.45604215
+2026,77424,Tae Davis,Oklahoma,False,main,1,1,0.71775233,0.48489422
+2026,78767,Xzayvier Brown,Oklahoma,False,main,1,0,0.91459443,0.6611628
+2026,127113,Derrion Reid,Oklahoma,False,limited,1,0,0.72117142,0.48583452
+2026,72638,Anthony Roy,Oklahoma St.,False,limited,1,0,0.79493023,0.49618904
+2026,74465,Parsa Fallah,Oklahoma St.,False,main,1,1,0.49733854,0.32117512
+2026,77468,Kanye Clary,Oklahoma St.,False,under_250,1,0,0.6562191,0.35490795
+2026,77932,Isaiah Coleman,Oklahoma St.,False,main,1,0,0.80230928,0.31432571
+2026,78238,Christian Coleman,Oklahoma St.,False,main,1,1,0.60811224,0.30702578
+2026,78969,Jaylen Curry,Oklahoma St.,False,main,1,1,0.81897998,0.35311759
+2026,127960,Vyctorius Miller,Oklahoma St.,False,main,1,0,0.68697036,0.44488376
+2026,74380,Miles Stewart,Oregon,False,limited,0,0,0.25851148,0.098963514
+2026,77902,Takai Simpkins,Oregon,False,unclassified,1,1,0.61344755,0.22005706
+2026,78136,Devon Pryor,Oregon,False,limited,0,0,0.36307979,0.24292101
+2026,79355,Sean Stewart,Oregon,False,main,1,0,0.66470876,0.39529127
+2026,76340,Josh Reed,Penn St.,False,main,1,0,0.5151062,0.23426413
+2026,78373,Sasa Ciani,Penn St.,False,main,0,0,0.69821616,0.37865169
+2026,76139,Barry Dunning Jr.,Pittsburgh,True,main,1,0,0.65850831,0.44003049
+2026,76857,Damarco Minor,Pittsburgh,True,main,1,1,0.88770901,0.62271284
+2026,127736,Nojus Indrusaitis,Pittsburgh,True,under_250,1,0,0.16976389,0.079425767
+2026,74678,Liam Murphy,Purdue,False,main,0,0,0.61973262,0.28871029
+2026,79380,Oscar Cluff,Purdue,False,main,1,1,0.90998769,0.6277834
+2026,76243,Darren Buchanan Jr.,Rutgers,False,main,1,0,0.76323272,0.41580776
+2026,77981,Tariq Francis,Rutgers,False,main,1,1,0.82964923,0.38309704
+2026,78193,Baye Fall,Rutgers,False,under_250,0,0,0.15768223,0.052016008
+2026,73069,Jaron Pierre Jr.,SMU,True,main,1,1,0.83952416,0.4805912
+2026,77594,Corey Washington,SMU,True,main,1,1,0.78728868,0.52608452
+2026,78235,Sam Walters,SMU,True,limited,0,0,0.63699137,0.42912459
+2026,74192,Meechie Johnson,South Carolina,False,limited,1,0,0.66590955,0.3557816
+2026,74422,Kobe Knox,South Carolina,False,main,1,0,0.61979956,0.34421419
+2026,76015,Mike Sharavjamts,South Carolina,False,main,1,0,0.80419311,0.55098444
+2026,77011,Christ Essandoko,South Carolina,False,limited,0,0,0.5293805,0.23679123
+2026,79075,Elijah Strong,South Carolina,False,main,1,0,0.58212409,0.16964795
+2026,127042,Nordin Kapic,South Carolina,False,main,0,0,0.68167271,0.40589563
+2026,75048,Bryce Zephir,Syracuse,True,main,0,0,0.26927271,0.08043444
+2026,75881,William Kyle III,Syracuse,True,limited,1,0,0.73672804,0.3368584
+2026,77777,Ibrahim Souare,Syracuse,True,main,0,0,0.34161992,0.15563082
+2026,77779,Naithan George,Syracuse,True,main,1,1,0.87468143,0.63230958
+2026,78635,Nate Kingz,Syracuse,True,main,1,1,0.63966812,0.44331362
+2026,127343,Tyler Betsey,Syracuse,True,limited,1,0,0.47705764,0.22319628
+2026,75892,Jayden Pierre,TCU,False,main,1,1,0.79899326,0.53977841
+2026,76784,Tanner Toolson,TCU,False,main,1,0,0.75637497,0.51200999
+2026,78954,Brock Harding,TCU,False,main,1,1,0.85403241,0.51972856
+2026,126747,Liutauras Lelevicius,TCU,False,main,1,1,0.61210438,0.42421093
+2026,128380,Vianney Salatchoum,TCU,False,main,0,0,0.37440207,0.15100867
+2026,76218,Ja'Kobi Gillespie,Tennessee,False,main,1,1,0.96590851,0.759006
+2026,76897,Amaree Abram,Tennessee,False,main,0,0,0.74732833,0.39959662
+2026,77709,Jaylen Carey,Tennessee,False,main,1,1,0.64199991,0.33451465
+2026,76133,Camden Heide,Texas,False,main,1,0,0.68536571,0.44873747
+2026,77677,Simeon Wilcher,Texas,False,main,1,1,0.86834419,0.58653868
+2026,77688,Brandon Taylor,Texas,False,unclassified,0,0,0.089559883,0.035344486
+2026,78002,Dailyn Swain,Texas,False,main,1,1,0.85904713,0.63619125
+2026,128385,Matas Vokietaitis,Texas,False,main,1,1,0.44293558,0.15737883
+2026,71003,Rashaun Agee,Texas A&M,False,main,1,1,0.72069993,0.4881175
+2026,75558,Ali Dibba,Texas A&M,False,main,1,1,0.76458243,0.42462134
+2026,75595,Zach Clemence,Texas A&M,False,under_250,1,0,0.66459207,0.37038918
+2026,76315,Jacari Lane,Texas A&M,False,main,1,1,0.86690992,0.58683398
+2026,76924,Federiko Federiko,Texas A&M,False,main,0,0,0.80355207,0.60040478
+2026,77083,Rylan Griffen,Texas A&M,False,main,1,0,0.75967632,0.41015024
+2026,77244,Pop Isaacs,Texas A&M,False,limited,1,0,0.89322455,0.53363142
+2026,77758,Mackenzie Mgbako,Texas A&M,False,main,0,0,0.83504973,0.51938359
+2026,77837,Marcus Hill,Texas A&M,False,main,1,1,0.81709916,0.51214972
+2026,78983,Josh Holloway,Texas A&M,False,main,0,0,0.60014889,0.23948925
+2026,126598,Jamie Vinson,Texas A&M,False,under_250,0,0,0.22699962,0.10460071
+2026,76432,LeJuan Watts,Texas Tech,False,main,1,0,0.84876528,0.45278958
+2026,77018,Tyeree Bryan,Texas Tech,False,main,1,0,0.80480643,0.56789307
+2026,77071,Donovan Atwell,Texas Tech,False,main,1,1,0.66519451,0.37619768
+2026,126845,Josiah Moseley,Texas Tech,False,limited,0,0,0.37388004,0.16252283
+2026,128274,Luke Bamgboye,Texas Tech,False,main,0,0,0.61749585,0.39961949
+2026,71448,Devan Cambridge,UCF,False,under_250,1,1,0.27422402,0.12687074
+2026,74080,Themus Fulks,UCF,False,main,1,1,0.82323978,0.29400315
+2026,76690,George Beale Jr.,UCF,False,main,0,0,0.69672791,0.39403125
+2026,76747,Jeremy Foumena,UCF,False,under_250,0,0,0.35551519,0.1663314
+2026,76836,Riley Kugel,UCF,False,main,1,1,0.79847781,0.58797322
+2026,78133,Chris Johnson,UCF,False,unclassified,1,0,0.46921299,0.19005075
+2026,78230,Kris Parker,UCF,False,limited,0,0,0.36911227,0.17077113
+2026,79248,Jordan Burks,UCF,False,main,1,0,0.30942785,0.14088381
+2026,127090,Carmelo Pacheco,UCF,False,main,1,0,0.49046436,0.17006373
+2026,127729,John Bol,UCF,False,under_250,1,1,0.0890011,0.038688105
+2026,128212,Jamichael Stillwell,UCF,False,main,1,1,0.69901473,0.29790916
+2026,76376,Donovan Dent,UCLA,False,main,1,1,0.9513705,0.71035659
+2026,77571,Steven Jamerson II,UCLA,False,main,0,0,0.54092613,0.22289921
+2026,78292,Jamar Brown,UCLA,False,main,1,0,0.77124389,0.49881746
+2026,79173,Xavier Booker,UCLA,False,limited,1,0,0.74991704,0.35218133
+2026,127032,Anthony Peoples Jr.,UCLA,False,under_250,0,0,0.03394614,0.013259122
+2026,72450,Chad Baker-Mazara,USC,False,main,1,1,0.94023524,0.63889392
+2026,73200,Kam Woods,USC,False,main,1,0,0.83592841,0.4143176
+2026,74439,Ryan Cornish,USC,False,main,0,0,0.89799262,0.40050579
+2026,75286,Jaden Brownell,USC,False,main,0,0,0.80568446,0.5156719
+2026,75895,Ezra Ausar,USC,False,main,1,0,0.68470583,0.4661735
+2026,76583,Rodney Rice,USC,False,main,0,0,0.83731062,0.64259571
+2026,77942,Jordan Marsh,USC,False,main,1,0,0.92686786,0.45183356
+2026,77964,EJ Neal,USC,False,main,0,0,0.53819504,0.2320364
+2026,78008,Gabe Dynes,USC,False,main,0,0,0.50897139,0.26762962
+2026,126518,Jacob Cofie,USC,False,main,1,1,0.71666492,0.39052699
+2026,127531,Amarion Dickerson,USC,False,main,0,0,0.82242384,0.5269867
+2026,74968,James Okonkwo,Utah,False,main,1,0,0.58389452,0.2987699
+2026,77821,Terrence Brown,Utah,False,unclassified,1,0,0.80760297,0.32705747
+2026,78212,Seydou Traore,Utah,False,main,1,0,0.67254697,0.30082941
+2026,79318,Don McHenry,Utah,False,main,1,0,0.88154318,0.5441234
+2026,127574,Jahki Howard,Utah,False,limited,0,0,0.59888897,0.35778906
+2026,128057,Elijah Moore,Utah,False,limited,0,0,0.52619529,0.23002963
+2026,73566,Duke Miles,Vanderbilt,False,main,1,1,0.91206557,0.67142802
+2026,74298,Frankie Collins,Vanderbilt,False,limited,0,0,0.8621005,0.48908772
+2026,76415,Mason Nicholson,Vanderbilt,False,main,0,0,0.61686536,0.42556382
+2026,76760,Jalen Washington,Vanderbilt,False,main,1,1,0.75554945,0.45755084
+2026,77640,AK Okereke,Vanderbilt,False,main,1,1,0.88698199,0.60400782
+2026,78725,Tyler Harris,Vanderbilt,False,main,0,0,0.57238832,0.23538372
+2026,73324,Devin Tillis,Virginia,True,main,0,0,0.88770151,0.62638607
+2026,75409,Malik Thomas,Virginia,True,main,1,0,0.91311479,0.52182377
+2026,76114,Jacari White,Virginia,True,main,1,0,0.7709465,0.52187384
+2026,76780,Dallin Hall,Virginia,True,main,1,1,0.87643428,0.6417996
+2026,77028,Ugonna Onyenso,Virginia,True,limited,1,1,0.53155718,0.32775583
+2026,79232,Sam Lewis,Virginia,True,main,1,1,0.46561332,0.25724473
+2026,77980,Jailen Bedford,Virginia Tech,True,limited,1,0,0.69496382,0.31085644
+2026,78520,Amani Hansberry,Virginia Tech,True,main,1,1,0.82245046,0.60878331
+2026,127711,Izaiah Pasha,Virginia Tech,True,main,0,0,0.48647225,0.20242534
+2026,76617,Nate Calmese,Wake Forest,True,main,1,1,0.85775539,0.47426003
+2026,77196,Mekhi Mason,Wake Forest,True,main,1,0,0.62808386,0.42007779
+2026,77834,Myles Colvin,Wake Forest,True,main,1,0,0.66293306,0.35537366
+2026,78845,Cooper Schwieger,Wake Forest,True,main,1,0,0.62066293,0.35411171
+2026,127490,Sebastian Akins,Wake Forest,True,main,1,0,0.65162069,0.22475971
+2026,73714,Jacob Ognacevic,Washington,False,main,0,0,0.69751997,0.48340709
+2026,74904,Quimari Peterson,Washington,False,main,1,0,0.9197495,0.61174856
+2026,77328,Desmond Claude,Washington,False,main,0,0,0.84037636,0.5752928
+2026,79127,Wesley Yates III,Washington,False,main,1,1,0.64984356,0.45018329
+2026,127366,Bryson Tucker,Washington,False,limited,0,0,0.50393536,0.2357713
+2026,127765,Lathan Sommerville,Washington,False,main,0,0,0.48693461,0.22097477
+2026,74350,Chance Moore,West Virginia,False,main,1,0,0.7798863,0.39337145
+2026,74356,Honor Huff,West Virginia,False,main,1,1,0.6985474,0.49445265
+2026,76226,Jackson Fields,West Virginia,False,main,0,0,0.56955694,0.30786086
+2026,76540,Brenen Lorient,West Virginia,False,main,1,0,0.83235473,0.44773638
+2026,76559,Treysen Eaglestaff,West Virginia,False,main,1,1,0.70932629,0.39221019
+2026,76668,Harlan Obioha,West Virginia,False,main,1,1,0.658296,0.39443971
+2026,77900,Jasper Floyd,West Virginia,False,main,1,1,0.81201107,0.46905225
+2026,78220,Morris Ugusuk,West Virginia,False,main,0,0,0.6538844,0.34013891
+2026,73590,Nick Boyd,Wisconsin,False,main,1,1,0.9141788,0.64128095
+2026,76753,Andrew Rohde,Wisconsin,False,main,1,0,0.74930638,0.31888751
+2026,77335,Braeden Carrington,Wisconsin,False,main,1,0,0.70515567,0.29325719
+2026,127877,Austin Rapp,Wisconsin,False,main,1,1,0.62198387,0.26187464
