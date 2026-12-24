@@ -1,6 +1,6 @@
 # Recruiting outcomes v4
 
-These are labels for the first destination season. Both scouting boards forecast the same outcomes. A recruit's prior possession count affects the predictors, never whether his destination outcome counts.
+These are labels for the first destination season. Both scouting boards display one Impact Player probability. Rotation is an internal step in calculating it. The research files retain both estimates for auditing. A recruit's prior possession count affects the predictors, never whether his destination outcome counts.
 
 1. **In the Rotation** means played at least 35% of one available lineup spot's minutes at an ACC, Big Ten, Big 12 or SEC program. Power Four membership follows the destination season. For a 40-minute regulation game this is 14 minutes per scheduled game on average. We count all covered team games, including postseason and games the individual missed.
 2. **Impact Player** means made that rotation and had full-season total RAPM strictly above the destination season's median among rated ACC rotation players. All ACC rotation players, including returners, set the benchmark.

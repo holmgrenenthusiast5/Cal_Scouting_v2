@@ -14,7 +14,7 @@ roles=pd.read_csv('skill_score/results/legacy_scores.csv')
 verified=pd.read_csv(out/'verified_ids.csv')
 skill=pd.read_csv('skill_score/results/contributions.csv').set_index('id')
 forecasts=pd.read_csv('outcomes/forecasts.csv').set_index(['board','id'],verify_integrity=True)
-cols=['In the Rotation (%)','Impact Player (%)']
+cols=['Impact Player (%)']
 published={}
 external=pd.read_csv('outcomes/sources.csv.gz').query('year==2026').set_index('id',verify_integrity=True)
 ratings=pd.concat(pd.read_csv(f) for f in sorted(Path('reproduce/inputs').glob('scouting-*.csv'))).set_index('id',verify_integrity=True)
@@ -67,7 +67,7 @@ for board,file,key in [('main','scouting-board.csv','Player'),('limited','limite
         if name not in links.index:continue
         link=links.loc[name]
         box=int(link.box_id)
-        prediction=forecasts.loc[(board,box),['rotation_p','impact_p']]
+        prediction=forecasts.loc[(board,box),['impact_p']]
         data.loc[i,cols]=(prediction*100).round(2).values
         data.loc[i,'Score status']='Identity checked'
         vals=data.loc[i,cols+['Skill Score percentile']].tolist()

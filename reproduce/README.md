@@ -13,7 +13,7 @@ The final check compares SHA-256 hashes of the generated artifacts with the rele
 | Current forecasts | Recreates [two rotation-based outcomes](../outcomes/README.md), fits one logistic and one conditional XGBoost model, and writes the probabilities and validation results under outcomes/. |
 | Skill Score | Refits the position-specific models from the frozen skill table, writes their coefficients, held-out predictions and player contributions, and regenerates the board percentiles. |
 | Historical evaluation | Recomputes all reported statistics and tie sensitivity using the frozen player-level forecasts and audited outcomes. |
-| Published boards | Rebuilds staff CSVs, coverage counts and the JavaScript scores used by the site. Both boards read both probabilities from outcomes/forecasts.csv. |
+| Published boards | Rebuilds staff CSVs, coverage counts and the JavaScript scores used by the site. Both boards and their CSVs display only the Impact Player probability. The internal Rotation estimate remains in outcomes/forecasts.csv. |
 | Historical ridge and XGBoost | Fits an independent main-board model and saves its trees, feature order, empirical errors, thresholds, scouting scores and walk-forward forecasts under generated/. |
 
 ## Scope and input provenance
