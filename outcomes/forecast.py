@@ -153,7 +153,14 @@ runs = {key:validate(configs[key]) for key in ['original_pair','external_pair','
 # Sensitivity check only. The first archived class lacks all original RAPM inputs.
 runs['long_impact'] = validate(configs['original_pair'],impact_history=early.query('season == 2023'))
 runs.update({'short_'+k:v for k,v in legacy.items()})
-runs['external_pair'][0][['season','id','rotation','impact','rotation_p','impact_p']].to_csv(
+# Preserve the original comparison arms and hold their training cohort fixed.
+six_rotation = ['prior_mpg','height','d1']
+six_impact = [k for k in original_impact if k in {'prior_mpg','height','O','D','external_volume','context'}]
+for name, pair in [('six',six_impact), ('six_external',[{'O':'orapm','D':'drapm'}.get(k,k) for k in six_impact]),
+                   ('six_without_pair',[k for k in six_impact if k not in ('O','D')])]:
+    configs[name] = (six_rotation,pair)
+    runs[name] = validate(configs[name])
+runs['six_external'][0][['season','id','rotation','impact','rotation_p','impact_p']].to_csv(
     ROOT/'external_backtest.csv',index=False,float_format='%.8g')
 complete = data.dropna(subset=['O','D','orapm','drapm'])
 for key in ['original_pair','external_pair','without_pair']:
@@ -164,7 +171,7 @@ for group in ['P4','ACC','limited']:
     print(group)
     print(comparison[comparison['sample']==group].pivot(index='model',columns='target',values=['auc','brier']).round(5).to_string())
 
-held,stats = runs['original_pair']
+held,stats = runs['six']
 preds = [t+'_p' for t in TARGETS]
 columns = ['season','id','player','school','acc','exposure']+TARGETS+preds
 held[columns].to_csv(ROOT/'backtest.csv',index=False,float_format='%.8g')
@@ -180,8 +187,8 @@ pd.DataFrame(calibration,columns=['sample','target','decile','n','forecast','obs
     ROOT/'calibration.csv',index=False,float_format='%.8g')
 scout = pd.concat(pd.read_csv(f) for f in sorted((ROOT.parent/'reproduce/inputs').glob('scouting-*.csv')))
 scout = attach(scout.merge(minutes.query('season==2027'),on='id',how='left',validate='one_to_one'))
-assert scout.id.is_unique and scout[list(set().union(*configs['original_pair']))].notna().all().all()
-forecast(data,scout,configs['original_pair'],save=True,rotation_history=extra_rotation)[['board','id']+preds].to_csv(
+assert scout.id.is_unique and scout[list(set().union(*configs['six']))].notna().all().all()
+forecast(data,scout,configs['six'],save=True,rotation_history=extra_rotation)[['board','id']+preds].to_csv(
     ROOT/'forecasts.csv',index=False,float_format='%.9g')
 
 # Supplemental legacy checks retain the originally reported training windows.
